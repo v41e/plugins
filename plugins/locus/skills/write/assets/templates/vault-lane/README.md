@@ -1,25 +1,35 @@
 # <!-- Lane Name -->
 
-<!-- One-line description; use a semantic title such as Projects or Resources. -->
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
 
 ## Overview
 
-<!-- Lane purpose and when to use it, applying its PARA meaning from the root. -->
+<!-- Lane purpose and when to use it. Projects have committed bounded outcomes;
+Areas hold ongoing responsibilities; Resources hold reusable knowledge;
+Archives retain inactive material. Apply only this lane's meaning. -->
 
-## Structure
+## Layout
 
-<!-- Replace this example with verified downward child folders and topic owners.
-Expand grouping folders only as far as their direct meaningful boundaries.
+<!-- Illustrative boundaries only: use actual relevant paths; omit missing or
+routine entries. Preserve established names. -->
 
-- [`child-folder/`](child-folder/): one-line purpose:
-  - [`nested-folder/`](child-folder/nested-folder/): narrower purpose.
-- [`AGENTS.md`](AGENTS.md): lane operating instructions.
--->
+```text
+└── <topic>/  # Knowledge owned by this lane
+```
 
 ## Boundaries
 
-- **Keep here:** <!-- Which topics or responsibilities this lane owns. -->
-- **Move elsewhere:**
-  <!-- Which neighboring lane owns material outside this purpose. -->
+- **Keep here:** <!-- Topics or responsibilities owned by this lane. -->
+- **Place elsewhere:** <!-- Neighboring owner and the reason. -->
 - **Naming:**
-  <!-- Existing naming convention; default child folders to kebab-case. -->
+  <!-- Existing convention; new child names default to kebab-case. -->
+- **Completion:**
+  <!-- When applicable: evidence, reconciliation and retention. -->
+
+<!-- Illustrative Projects boundary; do not copy into other lanes unchanged:
+- Keep here: a committed migration with a defined outcome and completion evidence.
+- Place elsewhere: reusable migration patterns belong to the existing Resources
+  owner; ongoing service responsibility belongs to Areas.
+- Completion: reconcile reusable findings and unfinished work before archiving;
+  follow the established retention/acceptance policy. -->

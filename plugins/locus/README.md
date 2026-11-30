@@ -2,31 +2,29 @@
 
 ## Overview
 
-Find authoritative content and put verified knowledge in its proper owner. Locus
-means place: entrypoints help humans and agents start work; topic docs own
-explanations and reference material. Writing style remains the caller's choice.
+Locus finds, places and preserves information in its proper owner.
 
-## Structure
+## Layout
 
-- [`skills/`](skills/): instruction-driven skills:
-  - [`find/`](skills/find/): read-only ownership and evidence discovery
-  - [`write/`](skills/write/): content placement, reconciliation, and templates
-  - [`using/`](skills/using/): skill selection
-- [`docs/`](docs/): configuration documentation
-- [`examples/`](examples/): generic, publishable examples:
-  - [`knowledge-map/`](examples/knowledge-map/): discovery-map starting point
-- [`plugin.json`](plugin.json): portable package identity
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json): Codex discovery and
-  interface
-- [`AGENTS.md`](AGENTS.md): package operating contract
+```text
+├── skills/
+│   ├── find/SKILL.md   # locus:find — locate authoritative sources
+│   ├── write/SKILL.md  # locus:write — place and preserve information
+│   └── using/SKILL.md  # locus:using — choose a capability
+└── examples/
+    └── knowledge-map/  # Generic discovery-map starting point
+```
 
 ## Quickstart
 
-Install `locus` from the `v41e` marketplace in a compatible client and reload
-its plugins. Invoke `locus:find` or `locus:write`; use `locus:using` when
-unsure.
+Install `locus@v41e` and reload. Start with [Using](skills/using/SKILL.md), or
+invoke [Find](skills/find/SKILL.md) or [Write](skills/write/SKILL.md).
 
 ## Configuration
 
-Optional cross-destination discovery uses a
-[knowledge map](docs/knowledge-map.md).
+Cross-destination discovery uses an optional private knowledge map. Copy the
+[example](examples/knowledge-map/AGENTS.md) outside this public package and
+provide its directory or `AGENTS.md` path explicitly or through
+`KNOWLEDGE_MAP_PATH`. Local discovery works without a map. The
+[map adapter](skills/find/references/platforms/knowledge-map.md) defines default
+locations and lookup behavior.

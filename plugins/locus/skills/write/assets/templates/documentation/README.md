@@ -1,18 +1,29 @@
 # Documentation
 
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
+
 ## Overview
 
-<!-- Documentation scope and audience; distinguish repository-wide subjects from
-package-local owners. Keep this file an entrypoint. -->
+<!-- Scope, audience and distinction from package-local documentation. -->
 
-## Structure
+## Layout
 
-<!-- One-line links to existing topic owners, grouped only when navigation needs it:
-- [Subject](subject.md): purpose and audience.
-- [Package](../packages/package/): package-local subject owner.
-Preserve meaningful source or generated-reference pointers at their owning passage rather than adding a routine Sources inventory.
--->
+<!-- Illustrative boundaries only: use actual relevant paths; omit missing or
+routine entries. Preserve established names. -->
+
+```text
+└── <topic>.md  # Subject and intended reader
+```
 
 ## Quickstart
 
-<!-- Optional. Add the shortest useful orientation or working path when it benefits readers. Remove this section when Structure already provides enough orientation. -->
+<!-- Optional: shortest useful orientation; omit when Layout is sufficient. -->
+
+<!-- Example orientation, only when these owners exist:
+Start with [<concept>](<topic>.md) to understand <decision/context>, then use
+[<guide>](<guide>.md) for <task>. Generated references come from <source owner>.
+Use a short real command/example instead when documentation itself is runnable. -->
+
+Start with [<!-- Topic -->](<!-- Verified local path -->) to
+<!-- understand a concept or complete a first task -->.

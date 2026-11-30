@@ -1,51 +1,47 @@
 # <!-- Vault Name -->
 
-<!-- One-line description. -->
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
 
 ## Overview
 
-<!-- Vault purpose, audience, and when to use it; keep topic explanations in notes. -->
+<!-- Purpose, audience and the knowledge owned here. -->
 
-## Structure
+## Layout
 
-<!-- Numbered PARA defaults for new or explicitly reset structures. Preserve an
-established organization unless migration is requested. List actual lanes;
-each lane's entrypoints own its children. -->
+<!-- Illustrative boundaries only: use actual relevant paths; omit missing or
+routine entries. Preserve established names. -->
 
-- [`00-inbox/`](00-inbox/): capture, drafts, and unclassified material.
-- [`10-projects/`](10-projects/): active efforts with defined outcomes and an
-  end state.
-- [`20-areas/`](20-areas/): ongoing responsibilities without a fixed end date.
-- [`30-resources/`](30-resources/): reusable references organized by topic.
-- [`40-archives/`](40-archives/): inactive material kept for future reference.
-- [`90-system/`](90-system/): templates and current organizational rules.
-- [`AGENTS.md`](AGENTS.md): vault operating instructions.
+```text
+├── inbox/      # Captures awaiting placement
+├── projects/   # Committed efforts with an end state
+├── areas/      # Continuing responsibilities
+├── resources/  # Reusable subject knowledge
+├── archives/   # Retained inactive material
+├── system/     # Templates and views
+└── docs/       # Vault explanations
+```
 
-## Policies
+## Boundaries
 
-### Naming & Placement
+- Give each fact one editable owner; link related knowledge in context.
+- Keep topic explanations in notes and local navigation in lane entrypoints.
+- Preserve established organization and naming unless migration is requested.
+- Capture unclassified material in the existing inbox; use the narrowest owner.
+- Preserve sources and distinguish evidence, decisions and proposals.
+- Keep implementation and work tracking with their declared owners.
+- Retain useful captures until reconciliation; archival/deletion need scope.
 
-<!-- Preserve existing conventions on refresh. These defaults apply to new or
-explicitly reset structures. -->
+## Conventions
 
-- Top-level lanes use `NN-kebab-case`; subfolders use `kebab-case`.
-- Notes use `kebab-case.md`; prefer nested folders over mixed name separators.
-- Put unclassified capture in `00-inbox/`; place structured notes directly in
-  the narrowest matching PARA lane.
-- Keep each note focused on one topic or responsibility; archive inactive
-  material.
+<!-- Optional: only vault-specific naming, placement or cross-vault boundaries.
+New/reset defaults use lowercase lanes, kebab-case folders and kebab-case.md
+notes; prefer nested folders over mixed separators. Canonical entrypoints use
+standard Markdown links resolving to files; preserve established note links. -->
 
-### Links & References
-
-- Use standard Markdown links in canonical entrypoints:
-  `[label](path/to/file.md)`.
-- Link directly to the topic owner and retain sources beside the claims they
-  support.
-
-### PARA
-
-<!-- The lane map defines Projects, Areas, Resources, and Archives. Record only
-additional local placement decisions here. -->
-
-- [PARA](https://fortelabs.com/blog/para/): organizing work and reusable
-  knowledge.
+<!-- Example shapes; adapt to the established vault:
+- **Notes:** `resources/<topic>/<note>.md`; use one focused subject per note.
+- **Links:** `[Deployment notes](<actual path>/deployment.md)` points to the
+  editable owner; retain source links beside the claims they establish.
+- **Placement:** a reusable finding belongs in Resources; a bounded commitment
+  belongs in Projects. Apply existing lane names rather than renaming them. -->
