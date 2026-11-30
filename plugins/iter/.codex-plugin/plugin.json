@@ -1,7 +1,7 @@
 {
   "name": "iter",
   "version": "1.5.0",
-  "description": "Brief project work, track contracts and evidence, maintain authorized changes, or explicitly dispatch project-owned tasks.",
+  "description": "Compose engineering loops from ideas to reviewed outcomes using selected providers; prepare read-only briefs or explicitly dispatch project work.",
   "author": {
     "name": "v41e",
     "url": "https://github.com/v41e"
@@ -11,20 +11,20 @@
   "license": "MIT",
   "keywords": [
     "iteration",
-    "tracking",
+    "engineering",
     "maintenance",
     "orchestration"
   ],
   "skills": "./skills/",
   "interface": {
     "displayName": "Iter",
-    "shortDescription": "Brief, track, maintain, or dispatch project work.",
-    "longDescription": "Read project state, synchronize work contracts and evidence gates, carry out authorized maintenance in the owning context, and explicitly dispatch caller work across exact projects.",
+    "shortDescription": "Engineering loops, briefs and project dispatch.",
+    "longDescription": "Park ideas; deliver feature, bug, task, maintenance or accepted-work outcomes with selected providers. Prepare read-only briefs or dispatch authorized projects. Placement preserves artifacts; repository CI/CD owns releases.",
     "developerName": "v41e",
     "defaultPrompt": [
-      "Prepare a status brief for this repository for the previous local calendar day, using the runtime timezone.",
-      "Maintain this repository within the authorized repair or documentation scope: [scope].",
-      "Create tasks to run this request sequentially in these saved projects: [projects]. Request: [task]."
+      "Use iter:deliver for [feature], with EGM design/planning and Superpowers execution. Stop at human checkpoints.",
+      "Use iter:ideate with egm:egm-brainstorm to explore [idea], then park it. No implementation.",
+      "Use iter:brief for yesterday's status in the runtime timezone."
     ],
     "websiteURL": "https://github.com/v41e/plugins/tree/main/plugins/iter",
     "privacyPolicyURL": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",

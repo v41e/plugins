@@ -7,60 +7,99 @@ description: Use when preparing a read-only status brief, focus plan, or retrosp
 
 ## Purpose
 
-Turn relevant evidence into judgments about outcomes, priorities, and decisions.
+Turn evidence into judgments about outcomes, priorities and decisions.
 
 ## Input
 
-Scope, direction, constraints, prior decisions, one captured `as_of`, and the
-caller or runtime IANA timezone.
+Scope, audience, goals/prior decisions, one captured `as_of` and the
+caller/runtime IANA timezone:
 
-| Mode | Windows | Reference |
-| ---- | ------- | --------- |
-| `status` | Historical `status_window` | [status.md](references/modes/status.md) |
-| `plan` | Future `planning_horizon`; optional historical `lookback` | [plan.md](references/modes/plan.md) |
-| `retrospective` | Historical `retrospective_window` | [retrospective.md](references/modes/retrospective.md) |
-
-Daily, weekly, and monthly are cadences. For unattended runs, report missing
-required inputs instead of guessing or waiting indefinitely.
+| Analysis | Required context |
+| -------- | ---------------- |
+| Status | Historical `status_window` and current work |
+| Plan | Future `planning_horizon`, unfinished work/dependencies, supplied capacity/review policy; optional historical `lookback` |
+| Retrospective | Historical `retrospective_window`, approved intentions, dated amendments and prior improvement decisions |
 
 ## Workflow
 
-1. Read the selected mode and caller's governing context: goals, latest human
-   decisions, prior briefs with responses or amendments, and relevant
-   [EGM artifacts](references/integrations/egm.md) or
-   [Superpowers artifacts](references/integrations/superpowers.md). Separate
-   recommendations from approved commitments; carry unfinished work forward.
-2. Resolve calendar windows against `as_of` in the supplied timezone, including
-   daylight saving. Filter historical events using exact UTC bounds
-   `start <= event < end`; keep future horizons separate.
-3. Screen the requested scope using supplied local evidence, compact
-   [Codex task summaries](references/harnesses/codex.md), or
-   [GitHub lists](references/platforms/github.md) as relevant. Select meaningful
-   changes and unresolved commitments or reviews; record discovery gaps. Quiet
-   work can still require attention.
-4. Verify details that could change the judgment: selected task turns,
-   decisions, PRs, checks, source, or docs. Read child instructions when
-   investigating that owner. Compact discovery accounts for scope; deep reads of
-   routine work need an evidenced reason. Reconcile newer evidence with old
-   failures or recommendations; stop when more detail would not change the
-   brief.
+```mermaid
+stateDiagram-v2
+    direction TB
+    state Evidence {
+        direction TB
+        state "Selected question, window and baseline" as Evidence_1
+        state "Compact evidence and relevant source details" as Evidence_2
+        [*] --> Evidence_1
+        Evidence_1 --> Evidence_2
+        Evidence_2 --> [*]
+    }
+
+    state Assessment {
+        direction TB
+        state "Apply the selected analysis contract" as Assessment_1
+        state "Consequences, alternatives and uncertainty" as Assessment_2
+        [*] --> Assessment_1
+        Assessment_1 --> Assessment_2
+        Assessment_2 --> [*]
+    }
+
+    state Synthesis {
+        direction TB
+        state "Judgment and next decision" as Synthesis_1
+        state "Evidence links and coverage limits" as Synthesis_2
+        [*] --> Synthesis_1
+        Synthesis_1 --> Synthesis_2
+        Synthesis_2 --> [*]
+    }
+
+    [*] --> Evidence
+    Evidence --> Assessment
+    Assessment --> Evidence: material gap can be resolved
+    Assessment --> Synthesis: supported judgment or explicit limits
+    Synthesis --> [*]
+```
+
+Screen compact evidence before deep reads. Load relevant
+[Codex](references/harnesses/codex.md),
+[GitHub](references/platforms/github.md), [EGM](references/integrations/egm.md)
+or [Superpowers](references/integrations/superpowers.md) evidence mappings.
+Resolve calendar windows in the supplied timezone; historical queries use UTC
+`start <= event < end`.
 
 ## Output
 
-Lead with the judgment, consequence for goals, and next outcome or decision.
-Support material claims with links; explain tradeoffs, deferrals, periods, and
-coverage. Separate discovery coverage from detailed verification; choose a
-useful shape for the audience.
+Judgment, consequence for goals, evidence links, coverage/limits and next
+decisions:
+
+| Analysis | Result |
+| -------- | ------ |
+| Status | Progress, current risks, unresolved commitments and decisions/reviews due; brief when healthy with no action due |
+| Plan | Feasible recommended outcomes, completion criteria, dependencies, rationale, deferrals and known owners; no new work is a valid recommendation |
+| Retrospective | Results versus approved intent, material deviations/causes and continue/change/stop recommendations; separate outstanding approved work from new proposals |
 
 ## Rules
 
-- Remain read-only: no file, Git, remote, task, schedule, or live-system
-  mutations, including task creation or continuation.
-- Missing, inaccessible, or truncated evidence makes affected conclusions
-  **Unknown** or **Partial**. Continue supported analysis.
-- Distinguish interval activity from current state observed at collection time;
-  today's files or backlog do not establish historical state.
-- Approval requires explicit evidence. Artifact existence, status, silence, and
-  prior proposals do not establish commitments or authorize work.
-- Human attention means an evidenced decision or reserved review. Activity alone
-  does not prove release, deployment, acceptance, or impact.
+- **Scope:** evidence sources stay read-only across files, Git, records, chats,
+  schedules and live systems. Producing the requested brief grants no dispatch
+  or work-state mutation.
+- **Coverage:** missing/inaccessible/truncated evidence is **Unknown** or
+  **Partial**. Report missing required unattended inputs rather than guessing.
+- **Time:** current state is not interval progress. Distinguish integrated,
+  released and deployed; activity/status/silence does not establish acceptance.
+- **Status:** relate changes, quiet work and investigations to goals. Supersede
+  CI failure only with newer success for the same stable workflow, branch and
+  commit; incomplete attempts remain **Partial**.
+- **Plan:** query historical progress only within `lookback`, never future
+  events. Compare impact, urgency, dependencies, readiness and uncertainty
+  against supplied capacity; label assumptions, invent no budgets or project
+  limits. Reconcile earlier recommendations with later human decisions; consider
+  stopping low-value work and opportunities beyond the backlog. Recommend focus,
+  not implementation steps or approved commitments.
+- **Retrospective:** without approved intent, state **Missing baseline** and
+  assess observed results without inventing commitments; linked decisions can
+  retain intent after temporary copies are removed. Preserve dated amendments
+  rather than rewriting original commitments. Assess execution and whether the
+  work was worthwhile, including evidenced rework/review delays; label causal
+  hypotheses and require repeated evidence for recurring friction.
+- **Finish:** stop when more evidence would not change the judgment. Daily,
+  weekly and monthly are cadences, not workflows; use only warranted sections.
