@@ -1,35 +1,34 @@
 ---
 name: shape
-description: Use when designing code structure, assessing maintainability, or refactoring a file or module, including code smells, responsibilities, interfaces, and design-pattern choices.
+description: Use when choosing code responsibilities/interfaces, assessing maintainability, or refactoring structure while preserving behavior.
 ---
 
 # Shape Code
 
 ## Purpose
 
-Choose clear code structure with the smallest useful change.
+Choose useful code structure within the caller's engineering workflow.
 
 ## Input
 
-Requested behavior or code scope; local conventions.
+Requested structural outcome/scope, consumers and contracts, project conventions
+and any accepted design, plan or verification evidence.
 
 ## Workflow
 
-| Mode | Task |
-| ---- | ---- |
-| Design | Choose responsibilities, interfaces, and dependencies. |
-| Refactor | Improve structure while preserving observable behavior. |
+| Operation | Use for |
+| --------- | ------- |
+| [Judgment](references/workflows/judgment.md) | Propose structure or assess maintainability without changing code |
+| [Refactor](references/workflows/refactor.md) | Implement an authorized structural change without changing behavior |
 
-Infer the mode. Inspect relevant code, callers, and tests. Use the checklist
-below; read only relevant reference entries. Match the condition before choosing
-a treatment. Assessments stay read-only; implement when requested. Reuse the
-caller's workflow.
+Infer the requested outcome and finish. Reuse an accepted treatment instead of
+selecting it again.
 
-## Output
+### Catalogue
 
-Decision or change, concrete benefit, verification, and remaining limits.
-
-## Rules
+Read only entries relevant to the actual structural problem. A smell is a lead,
+not a diagnosis or a request to apply every treatment. Prefer existing code and
+language features when a new abstraction adds no concrete value.
 
 | Problem | Direction |
 | ------- | --------- |
@@ -43,12 +42,21 @@ Decision or change, concrete benefit, verification, and remaining limits.
 | Code or indirection adds no value? | Check [dispensables](references/smells/dispensables.md). |
 | Current variation needs structure? | Compare [creation](references/patterns/creational.md), [composition](references/patterns/structural.md), or [behavior](references/patterns/behavioral.md) options. |
 
-- A smell invites inspection. Keep adequate code; justify each abstraction.
-- Reuse existing code and language features; follow project conventions.
-- Preserve validation, error handling, useful documentation, and safety.
-- Refactoring preserves supported external contracts, serialization, observable
-  identity, evaluation order, side effects, and failures. Internal interfaces
-  may change when their callers migrate together. Separate behavior fixes. For
-  infrastructure, preserve resource IDs/scopes, permissions, and lifecycle;
-  compare synthesized artifacts.
-- Verify affected contracts with focused checks.
+- Trace actual callers/consumers before recommending a shared abstraction.
+- Explain the concrete change each option makes easier, plus its cost.
+- Keep project/platform conventions and authoritative implementation contracts;
+  the catalogue supplies structural options, not replacement style guides.
+
+## Output
+
+Requested decision, assessment or verified change, with evidence and limits.
+
+## Rules
+
+- Keep scope and selected provider checkpoints. Reuse accepted inputs; add no
+  mandatory planning cycle, agent or artifact.
+- Unsettled system ownership/lifecycle belongs to the design owner; diagnosis
+  and execution belong to their selected methods. Forma supplies the structural
+  lens without restarting them.
+- Preserve validation, failures, useful documentation and applicable platform
+  guarantees.
