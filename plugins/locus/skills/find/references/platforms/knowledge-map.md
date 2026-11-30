@@ -1,29 +1,23 @@
 # Knowledge Map Adapter
 
+Use destination inventories as leads to verify against the selected owner.
+
 ## Capabilities
 
 | When | Capability | Result |
 | ---- | ---------- | ------ |
-| A destination outside the repository is needed | Resolved map directory or its `AGENTS.md` | Destination inventories |
-| An inventory matches the request | Smallest matching map entry | A candidate owner to verify |
-| The owner is selected | Destination instructions and owned files | Current evidence for the answer |
+| An owner outside the current repository is needed | Resolved map directory or its AGENTS.md | Destination inventory |
+| An inventory matches the request | Smallest matching entry | Candidate owner to verify |
+| An owner is selected | Nearest instructions and owned sources | Current evidence |
 
-## Entrypoint Resolution
+## Composition
 
-Resolve its entrypoint in this order:
+Resolve the entrypoint in order: explicit user path, `KNOWLEDGE_MAP_PATH`,
+repository `.knowledge-map/AGENTS.md`, then `~/.config/knowledge-map/AGENTS.md`.
+A path can name the directory or AGENTS.md. Read only the smallest matching
+inventory and the destination's relevant instructions/sources. The map owns
+inventory; the selected owner owns facts.
 
-1. explicit path from the user.
-2. `KNOWLEDGE_MAP_PATH`.
-3. repo-local `.knowledge-map/AGENTS.md`.
-4. `~/.config/knowledge-map/AGENTS.md`.
-
-An explicit value may name the directory or its `AGENTS.md`. Read the entrypoint
-and only the smallest matching destination inventory. The map owns destination
-inventory; the selected destination and its nearest instructions own facts.
-Before answering a factual question, read that destination's nearest `AGENTS.md`
-and only the relevant owned surface.
-
-## Boundary Semantics
-
-If no map exists, continue locally when possible. Report the missing map only
-when broader discovery is required, and never invent a destination.
+Without a map, continue locally when possible. Report it missing only when the
+question requires broader discovery; never invent a destination or set up a map
+merely to proceed.

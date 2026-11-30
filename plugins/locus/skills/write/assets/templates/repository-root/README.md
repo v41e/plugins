@@ -1,66 +1,82 @@
 # <!-- Project Name -->
 
-<!-- One-line description. -->
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
 
 ## Overview
 
-<!-- Briefly describe this project for humans in 1-3 sentences. Keep it high-level. For a package or plugin repository, add a compact list or table of direct children and link each child's README when useful. -->
+<!-- Explain what this project does, who it serves and when to use it in
+1-3 sentences. Keep this purpose distinct from its Layout or usage routing. -->
 
-## Structure
+## Layout
 
-<!-- Replace this example with verified downward directory boundaries. Follow the local navigation contract in references/targets/repository.md. Do not expand child internals here.
+<!-- Expand grouping folders until named functional owners are visible; stop
+before their internals. Adapt illustrative names to actual paths. Omit routine
+CI/community files; link owners in their relevant context. -->
 
-- [`packages/`](packages/): package grouping directory
-  - [`package-name/`](packages/package-name/): direct package boundary
-- [`plugins/`](plugins/): plugin grouping directory
-  - [`plugin-name/`](plugins/plugin-name/): direct plugin boundary
-- [`docs/`](docs/): detailed documentation
-- [`ARCHITECTURE.md`](ARCHITECTURE.md): cross-component relationships; include only when this file exists
-- [`AGENTS.md`](AGENTS.md): repository operating contract
--->
+```text
+├── packages/
+│   ├── <package-a>/  # Named component and purpose
+│   └── <package-b>/  # Distinct component and purpose
+└── docs/             # Domain explanations
+```
 
 ## Getting Started
 
-### Prerequisites
+<!-- Shortest real first use: a library call, CLI invocation, service startup
+or plugin installation/use. Include necessary prerequisites, setup and working
+directory; verification only when needed to reach that first result. Preserve
+useful existing instructions, but do not substitute a build/test/check inventory
+for usage. Remove steps that do not apply. -->
 
-<!-- List only the real prerequisites for this repository. Remove this section if there are none. -->
+<!-- Example shape for a CLI; replace it with the real library/service/plugin
+first-use path. Keep only steps needed to reach a useful result:
+Prerequisite: <supported runtime/tool and necessary credentials or input>.
+Run from <working directory>:
+```sh
+<verified install or setup command, if required>
+<verified invocation using a small representative input>
+```
+Expected result: <observable output or running behavior>.
+For a library, show a minimal import/call instead; for a plugin, show its actual
+installation and first invocation. A build command alone is not first use. -->
 
-Ensure you have the following installed:
+<!-- Fill the shortest actual use path; omit setup when none is required. -->
 
-- **<!-- Tool -->** (<!-- Version or constraint -->)
-- ...
+1. **Prepare:**
+   <!-- Necessary prerequisite/install/setup and working directory. -->
 
-### How to Use
-
-<!-- Keep only the steps needed for the repository's primary use. A CLI invocation, library example, or plugin installation may replace these examples; environment initialization is not mandatory. -->
-
-1. **Install Dependencies**:
-
-   ```sh
-   <!-- install or setup command -->
-   ```
-
-2. **Initialize Environment**:
-
-   ```sh
-   <!-- initialize command -->
-   ```
-
-3. **Verify Setup**:
+2. **Use:**
 
    ```sh
-   <!-- test, build, or verification command -->
+   <!-- Verified first invocation with representative input. -->
    ```
+
+   <!-- Replace the shell block with a minimal import/call for a library. -->
+
+3. **Result:** <!-- Observable useful output or running behavior. -->
+
+## Configuration
+
+<!-- Optional: link the verified configuration owner, including an existing
+CONFIGURATION.md. Keep names, defaults, constraints and examples in that owner;
+preserve setup needed for first use. Omit when no relevant configuration exists. -->
+
+<!-- Example shape, only when the owner exists:
+See [Configuration](<local configuration path>) for required values, defaults
+and operational constraints. Mention a required first-use value in Quickstart;
+do not duplicate the configuration reference here. -->
 
 ## Contributing
 
-<!-- Add contribution guidance or link to CONTRIBUTING.md only when it exists. -->
+<!-- Link CONTRIBUTING.md only when it exists. -->
 
-Please read the [CONTRIBUTING](CONTRIBUTING.md) guide for details on how to
-contribute. Pull requests, bug reports, and feature requests are welcome!
+<!-- When present: See [Contributing](CONTRIBUTING.md) for the development
+workflow and contribution expectations. Do not invent acceptance policy. -->
 
 ## License
 
-<!-- Read the real LICENSE file before naming its terms. -->
+<!-- State verified terms and link the existing license; omit unsupported facts. -->
 
-This project is licensed under the terms of the [LICENSE](LICENSE).
+<!-- Example shape after reading the license:
+Released under <verified terms>; see [License](LICENSE). -->

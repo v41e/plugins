@@ -1,40 +1,70 @@
 # <!-- Package Or Plugin Name -->
 
-<!-- One-line description. -->
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
 
 ## Overview
 
-<!-- Briefly describe this package or plugin for humans in 1-3 sentences. Keep it high-level. Add only local details that materially help a human understand what it is for and when to use it. -->
+<!-- Explain what this package or plugin does, who it serves and when to use it in
+1-3 sentences. Include its type or runtime only when meaningful to consumers.
+Keep this purpose distinct from its Layout or usage routing. -->
 
-- **Type**: <!-- Library | Service | Plugin | Infra | CLI | Scripts -->
-- **Runtime**: <!-- e.g. Node.js 20, Python 3.13 -->
+## Layout
 
-## Structure
+<!-- Show named capabilities beneath actual containers, then stop. For plugins,
+list skills/<name>/SKILL.md entries without their references/assets. Adapt these
+illustrative paths. Keep useful links beside relevant usage; exact paths in
+Layout suffice without linking every capability. -->
 
-<!-- Replace this example with verified local paths. Preserve useful links to verified owners and follow the repository's navigation conventions. Follow the local navigation contract in references/targets/repository.md.
-
-- [`src/`](src/): main implementation
-  - [`entrypoint.ts`](src/entrypoint.ts): primary entrypoint
-- [`tests/`](tests/): package tests
-- [`AGENTS.md`](AGENTS.md): package operating contract
--->
+```text
+├── <source>/
+│   ├── <capability-a>/  # Named functional owner
+│   └── <capability-b>/  # Distinct functional owner
+└── <docs>/             # Local domain explanations when relevant
+```
 
 ## Quickstart
 
-<!-- Show the shortest working path for this package's user: a library call, CLI invocation, service startup, or plugin installation. Preserve useful install/setup/use instructions and include checks only as needed; replace these example actions. -->
+<!-- Shortest real first use: a library call, CLI invocation, service startup
+or plugin installation/use. Include necessary prerequisites, setup and working
+directory; verification only when needed to reach that first result. Preserve
+useful existing instructions, but do not substitute a build/test/check inventory
+for usage. Remove steps that do not apply. -->
 
-- **Build**:
+<!-- Example shape for a CLI; replace it with the real library/service/plugin
+first-use path. Keep only steps needed to reach a useful result:
+Prerequisite: <supported runtime/tool and necessary credentials or input>.
+Run from <working directory>:
+```sh
+<verified install or setup command, if required>
+<verified invocation using a small representative input>
+```
+Expected result: <observable output or running behavior>.
+For a library, show a minimal import/call instead; for a plugin, show its actual
+installation and first invocation. A build command alone is not first use. -->
 
-  ```sh
-  <!-- primary command -->
-  ```
+<!-- Fill the shortest actual use path; omit setup when none is required. -->
 
-- **Test**:
+1. **Prepare:**
+   <!-- Necessary prerequisite/install/setup and working directory. -->
 
-  ```sh
-  <!-- package-local test command -->
-  ```
+2. **Use:**
+
+   ```sh
+   <!-- Verified first invocation with representative input. -->
+   ```
+
+   <!-- Replace the shell block with a minimal import/call for a library. -->
+
+3. **Result:** <!-- Observable useful output or running behavior. -->
 
 ## Configuration
 
-<!-- Link the verified configuration owner under docs/. Keep names, defaults, constraints, and examples in that topic page. Remove this section when there is no local configuration. -->
+<!-- Optional: link the verified configuration owner, including an existing
+CONFIGURATION.md. Keep names, defaults, constraints and examples in that owner;
+preserve setup needed for first use. Omit when no relevant configuration exists. -->
+
+<!-- Example shape, only when the owner exists:
+See [Configuration](<local configuration path>) for required values, defaults
+and operational constraints. Mention a required first-use value in Quickstart;
+do not duplicate the configuration reference here. -->

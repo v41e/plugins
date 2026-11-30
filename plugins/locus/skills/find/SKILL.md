@@ -1,55 +1,89 @@
 ---
 name: find
-description: Use when the user needs to locate relevant owned knowledge, active work, a repository, documentation, configuration, notes, or another knowledge destination.
+description: Use when authoritative information, its owner or read-only placement advice needs locating.
 ---
 
 # Find
 
 ## Purpose
 
-Find the smallest verified context that can answer the task. Start locally and
-broaden only when the task requires context outside local files.
+Find the smallest verified source/owner set that answers the request, including
+placement advice based on scope, authority and useful lifetime.
 
 ## Input
 
-- The user's request and any explicit path, issue, or pull request.
-- The current repository and nearest `AGENTS.md`.
+Question, supplied paths/links or selected surface, current owner and applicable
+instructions. A repository is optional.
 
 ## Workflow
 
-1. Select an explicitly named path, issue, or pull request first.
-2. For local context, read applicable `AGENTS.md` files from the repository root
-   to the selected owner. At each level, follow only the matching immediate
-   child and continue through nested boundaries when needed.
-3. Read only the selected owner's relevant code, tests, `README.md`, or `docs/`.
-4. Follow issue or pull-request links from the selected local artifact when
-   needed to answer the original question, regardless of remote state.
-5. Resolve any missing non-local context through the relevant mapping:
+```mermaid
+stateDiagram-v2
+    direction TB
+    state Locate {
+        direction TB
+        state "Selected source and owner" as Locate_1
+        state "Relevant instructions and candidates" as Locate_2
+        [*] --> Locate_1
+        Locate_1 --> Locate_2
+        Locate_2 --> [*]
+    }
 
-   | When | Capability | Result |
-   | ---- | ---------- | ------ |
-   | Remote work or delivery context is needed | [GitHub](references/platforms/github.md) | Work contract, coordination, or review evidence |
-   | The owner is outside the current repository | [Knowledge map](references/platforms/knowledge-map.md) | Candidate destination to verify locally |
+    state Verify {
+        direction TB
+        state "Read owned evidence" as Verify_1
+        state "Check facts and coverage" as Verify_2
+        [*] --> Verify_1
+        Verify_1 --> Verify_2
+        Verify_2 --> [*]
+    }
 
-   A map may locate the owner before GitHub supplies its work context. Verify
-   that owner's local sources; broaden again only if the question remains
-   unanswered.
-6. Stop as soon as the minimum verified owner set answers the task.
+    state Answer {
+        direction TB
+        state "Minimum useful pointers" as Answer_1
+        state "Limits and next action" as Answer_2
+        [*] --> Answer_1
+        Answer_1 --> Answer_2
+        Answer_2 --> [*]
+    }
+
+    [*] --> Locate
+    Locate --> Locate: another relevant lead
+    Locate --> Verify: candidates found
+    Locate --> Answer: discovery blocked or no candidate
+    Verify --> Locate: resolvable evidence gap within scope
+    Verify --> Answer: sufficient evidence or explicit limits
+    Answer --> [*]
+```
+
+- **Locate:** use the explicitly selected surface first, otherwise the current
+  owner. Follow relevant local `AGENTS.md` routing through matching children.
+- **Verify:** read owned evidence; distinguish implemented behavior, accepted
+  decisions, proposals and history. Follow relevant linked records regardless of
+  open/closed state.
+- **Answer:** stop at sufficient verified context. Repeat discovery only for a
+  relevant lead or resolvable gap in the original question.
+
+| When | Capability | Result |
+| ---- | ---------- | ------ |
+| Remote work/delivery context is needed | [GitHub](references/platforms/github.md) | Contract, coordination or review evidence |
+| An owner outside this repository needs locating | [Knowledge map](references/platforms/knowledge-map.md) | Candidate owner to verify |
+
+Other surfaces use native search/read and declared ownership; maps/adapters are
+optional, not required storage.
 
 ## Output
 
-Return the best pointer, why it matches, the minimum verified context, and the
-smallest useful next action. When asked about tracked work, state whether it is
-active and whether resumption is warranted. When ambiguous, return a few compact
-pointers.
+Best pointers, why they match, minimum verified context, coverage/uncertainty
+and next action. Label proposed placements; observed work state is not inferred
+readiness. Return compact alternatives when ownership is ambiguous.
 
 ## Rules
 
-- Keep retrieval read-only; do not create, edit, or distill knowledge.
-- Treat chat, memory, and map entries as discovery leads; verify facts against
-  the selected owner.
-- Parent instructions own routing and shared rules; the selected owner supplies
-  local facts. Sibling packages, the whole map, and unrelated history need a
-  reason in the original question.
-- Return any tracked-work next action to `iter:track` when installed.
-- If nothing matches clearly, say that instead of guessing.
+- Read-only: no creation, editing, publication, synchronization or execution.
+- Chat, memory and maps are leads; verify claims against their owner. Broader
+  searches, siblings and unrelated history need a reason in the request.
+- Missing/inaccessible/capped evidence is Unknown/Partial, not proof of absence.
+  Say when nothing matches clearly rather than guessing.
+- Requested changes belong to `locus:write`; engineering continuation belongs to
+  its execution owner. Discovery authorizes neither.

@@ -1,23 +1,36 @@
 # <!-- Lane Name --> Agents
 
+<!-- Adapt verified local content; preserve useful established sections. Remove
+unsupported or redundant headings, unused examples and authoring notes. -->
+
 ## Overview
 
-<!-- Additive lane-specific editing boundary; do not repeat local README explanations. -->
+<!-- Explain the lane purpose and editing scope. Inherit shared vault
+instructions and commands; add only meaningful local differences below. -->
 
-## Structure
+## Layout
 
-<!-- Replace this example with verified downward child folders and topic owners.
+<!-- Illustrative boundaries only: use actual relevant paths; omit missing or
+routine entries. Preserve established names. -->
 
-- [`child-folder/`](child-folder/): agent-relevant purpose or boundary:
-  - [`nested-folder/`](child-folder/nested-folder/): narrower purpose.
-- [`README.md`](README.md): human entrypoint and lane boundaries.
--->
+```text
+└── <topic>/  # Narrower knowledge owner
+```
 
 ## Guardrails
 
-- Keep this lane focused on the purpose and PARA meaning in `README.md`.
-- Place structured notes in the narrowest matching topic or child folder.
-- Route unclassified capture to the established lane or vault inbox.
-- Preserve sources and established note format; verify affected navigation
+- Follow this lane's declared purpose and placement boundaries.
+- Update the narrowest existing owner; route unclassified capture to the
+  established inbox. Preserve sources, note format and affected navigation
   links.
-<!-- Add only local maintenance or generator constraints that change editing. -->
+- Keep repository work/status in its tracker; avoid duplicate task lists.
+- Reconcile reusable findings and unfinished work before closure or archival.
+- Preserve recovery evidence; apply required acceptance and deletion authority.
+<!-- Add only meaningful local rules, such as project commitment evidence,
+resource provenance or managed-view constraints. -->
+
+<!-- Conditional local examples; do not repeat root rules:
+- A managed lane view is generated from <source>; edit <source>, not <view>.
+- A project note links <verified outcome/acceptance owner>; it does not become
+  a second repository issue tracker.
+Use only rules that describe this lane's established operation. -->
