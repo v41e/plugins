@@ -1,33 +1,34 @@
 ---
 name: using
-description: Use when choosing between a brief, work tracking, maintenance, or authorized project dispatch.
+description: Use when choosing an Iter entry point for ideas, engineering work, briefs or authorized project dispatch.
 ---
 
 # Using Iter
 
 ## Purpose
 
-Support iteration through evidence, work tracking, maintenance, and authorized
-project dispatch. Tracking records work; the owning execution context performs
-it.
+Choose the engineering loop or supporting operation that matches the request.
 
 ## Skills
 
 | Skill | Use for |
 | ----- | ------- |
-| `iter:brief` | Read-only status, focus plan, or retrospective |
-| `iter:track` | Work contracts, approval gates, and supplied review or delivery evidence |
-| `iter:maintain` | A bounded pass of authorized engineering or documentation maintenance |
-| `iter:orchestrate` | Explicit sequential creation or continuation of project-owned tasks |
-
-For requested action, use the matching skill. Discussion and project mentions do
-not authorize dispatch; Brief may discover tasks but never creates or continues
-them.
+| `iter:ideate` | Capture/explore an idea and park it |
+| `iter:deliver` | Feature, task, bug, maintenance or accepted-work delivery workflows |
+| `iter:brief` | Read-only status, focus plan or retrospective |
+| `iter:orchestrate` | Explicit ordered dispatch through project-owned tasks |
 
 ## Requirements
 
-No setup or maintained status database is required. Host and GitHub adapters
-depend on the capabilities available in the execution context. Orchestrate needs
-project-owned task capabilities and explicit dispatch authority. Locus
-placement, EGM design/review, and Superpowers engineering methods are optional
-integrations.
+Resume current work and accepted evidence. Optional
+[EGM](../deliver/references/integrations/egm.md),
+[Superpowers](../deliver/references/integrations/superpowers.md) and
+[Locus](../deliver/references/integrations/locus.md) integrations retain their
+methods; use available equivalents. Optional `forma:shape` guides code
+structure, design and refactoring within the selected method.
+
+Artifact-only updates use the placement capability directly. No tracking
+runtime, mirror, extra Issue or new chat is required. Diagnosis/design can be
+the whole request; Brief's plan selects focus rather than implementation steps.
+Delivery is a Deliver workflow; repository CI owns automated releases. Authority
+comes from caller/repository decisions, not skill selection.

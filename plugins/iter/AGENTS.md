@@ -2,61 +2,34 @@
 
 ## Overview
 
-This portable Agent Plugins package owns briefs, tracking, maintenance loops,
-and project dispatch. Keep host capabilities in adapters and engineering methods
-in their owning skills.
+Iter supports engineering work, briefs and authorized project dispatch.
 
-## Structure
+## Layout
 
-- [`skills/`](skills/): instruction-driven skills:
-  - [`brief/`](skills/brief/): read-only status, plan, and retrospective
-  - [`track/`](skills/track/): work contracts, approvals, and evidence gates
-  - [`maintain/`](skills/maintain/): bounded engineering or documentation
-    maintenance
-  - [`orchestrate/`](skills/orchestrate/): authorized sequential project
-    dispatch
-  - [`using/`](skills/using/): skill selection
-- [`docs/`](docs/): workflow documentation
-- [`plugin.json`](plugin.json): portable package identity
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json): Codex discovery and
-  interface
-- [`README.md`](README.md): human-facing package overview
-
-## Tech Stack
-
-- **Packaging**:
-  [Agent Plugins v1.0.0](https://raw.githubusercontent.com/agentplugins/agent-plugins-spec/refs/heads/main/spec/1.0.0.md)
-  in `plugin.json`; consult when changing portable metadata or package layout.
-- **Instructions**: Markdown [Agent Skills](https://agentskills.io/llms.txt);
-  use the agent index when changing skill format or resource-loading guidance.
-- **Codex compatibility**:
-  [Plugin format](https://developers.openai.com/plugins/build/plugins) in
-  `.codex-plugin/plugin.json`; consult when changing skill discovery or
-  interface metadata.
-
-## Checks
-
-Read changed skills with affected references; check approval, tracking,
-execution, discovery, and dispatch boundaries. Check links and representative
-decisions; keep private evaluation fixtures outside this public package.
+```text
+└── skills/
+    ├── ideate/SKILL.md       # iter:ideate — capture, explore and park
+    ├── deliver/SKILL.md      # iter:deliver — advance engineering work
+    ├── brief/SKILL.md        # iter:brief — status, focus and retrospective
+    ├── orchestrate/SKILL.md  # iter:orchestrate — authorized project dispatch
+    └── using/SKILL.md        # iter:using — choose a capability
+```
 
 ## Guardrails
 
-- Brief may discover and read across the requested scope; it never mutates or
-  dispatches.
-- Track owns records and gates. It never executes engineering work or delivers
-  code.
-- Maintain works in its authorized owner and selected checkout; it never
-  dispatches, merges, releases, deploys, creates schedules, or changes live
-  automations.
-- Orchestrate alone creates or continues project-owned tasks, only with human
-  authorization and exact assignment identity. It never edits child repositories
-  from an umbrella context.
-- Locus placement, EGM design/review, and Superpowers engineering methods are
-  optional integrations, not package dependencies or replacement workflows.
-- Fold recurring generic review feedback into existing Iter guidance; keep
-  domain and compatibility rules in their owning repository.
-- Keep references, including harness mappings, inside their owning skill.
-- Keep client metadata limited to discovery and interface adaptation. Live tool
-  schemas own host arguments and response semantics.
-- Keep package content generic; preserve unrelated worktree changes.
+- **[Brief](skills/brief/SKILL.md):** read evidence without changing work state
+  or dispatching; requested report artifacts remain allowed.
+- **Progress:** engineering evidence and caller/repository decisions establish
+  transitions. A saved artifact or receipt establishes neither approval nor
+  completion.
+- **Maintenance:** remain in the authorized owner/checkout; no merge, release,
+  deployment, project dispatch, scheduling or live-automation changes. Native
+  delivery has its own action grants; repository CI/CD owns releases.
+- **Dispatch:** [Orchestrate](skills/orchestrate/SKILL.md) alone
+  creates/continues explicitly authorized project assignments. No umbrella edits
+  to child repositories.
+- **Placement:** keep publication/preservation in its selected integration.
+  Retain active/unsynced evidence independently before provider cleanup, even
+  when that integration is unavailable.
+- **Scope:** generic loop improvements belong here; domain and compatibility
+  rules belong in their owning repository.
