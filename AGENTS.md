@@ -2,29 +2,32 @@
 
 ## Overview
 
-This repository is a public Agent Plugin marketplace. Keep root work focused on
-repository-wide distribution and knowledge; keep plugin behavior inside its
-owning directory under `plugins/`.
+This public marketplace distributes [Locus](plugins/locus/AGENTS.md),
+[Iter](plugins/iter/AGENTS.md) and [Forma](plugins/forma/AGENTS.md). Root owns
+shared packaging and contribution guidance; each package owns its skills.
 
-## Structure
+## Layout
 
-- [`plugins/`](plugins/): installable plugin packages:
-  - [`locus/`](plugins/locus/): Locus plugin; follow its local `AGENTS.md`
-  - [`iter/`](plugins/iter/): Iter plugin; follow its local `AGENTS.md`
-  - [`forma/`](plugins/forma/): Forma plugin; follow its local `AGENTS.md`
-- [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json):
-  package discovery catalog
-- [`release-please-config.json`](release-please-config.json) and
-  [`.release-please-manifest.json`](.release-please-manifest.json): shared
-  release configuration and version
-- [`.github/workflows/`](.github/workflows/): repository checks and release
-  automation
-- [`.rumdl.toml`](.rumdl.toml): shared Markdown lint and formatting policy
-- [`ARCHITECTURE.md`](ARCHITECTURE.md): consult before changing package formats,
-  distribution, or cross-plugin integration boundaries
-- [`CONTRIBUTING.md`](CONTRIBUTING.md): repository workflow and contribution
-  requirements
-- [`README.md`](README.md): human-facing repository overview
+```text
+├── plugins/
+│   ├── locus/                        # Find, place and preserve information
+│   ├── iter/                         # Engineering loops, briefs and dispatch
+│   └── forma/                        # Code design, assessment and refactoring
+├── .agents/plugins/marketplace.json  # Installation catalogue
+└── ARCHITECTURE.md                   # Distribution and integration boundaries
+```
+
+## Tech Stack
+
+- **Packaging:**
+  [Agent Plugins v1.0.0](https://raw.githubusercontent.com/agentplugins/agent-plugins-spec/refs/heads/main/spec/1.0.0.md)
+  in `plugin.json`; consult before changing portable metadata or package layout.
+- **Skills:** [Agent Skills](https://agentskills.io/llms.txt); consult before
+  changing skill format or resource loading.
+- **Codex:**
+  [plugin format](https://developers.openai.com/plugins/build/plugins) in
+  `.codex-plugin/plugin.json`; consult before changing discovery or interface
+  metadata.
 
 ## Checks
 
@@ -33,27 +36,48 @@ Run `rumdl check .` from the repository root.
 To format affected files, use `rumdl check --fix <paths>`, inspect the diff, and
 rerun the check.
 
-For metadata changes, verify catalog paths, matching manifest identities, and
-the shared release version.
-
 ## Code Style
 
-- Follow the [style guide](CONTRIBUTING.md#style-guide),
-  [code standards](CONTRIBUTING.md#code-standards), and
+- **Standards:** follow the [style guide](CONTRIBUTING.md#style-guide),
+  [code standards](CONTRIBUTING.md#code-standards) and
   [review guidance](CONTRIBUTING.md#review).
-- Skills, modes, workflows, and stages use `Purpose`, `Input`, `Workflow`,
-  `Output`, and `Rules` in that order. Put routing inside the relevant section.
-  Using skills are concise inventories: `Purpose`, `Skills`, and `Requirements`.
-- Platform and integration references map concepts or conditions to concrete
-  capabilities and their semantics; they do not define a second workflow.
-  Conditional capability tables use `When`, `Capability`, and `Result`.
+- **Skills:** use `Purpose`, `Input`, `Workflow`, `Output`, `Rules`, in that
+  order. Keep a single workflow in `SKILL.md`; defer only substantial alternate
+  workflows or conditional detail. Using inventories use `Purpose`, `Skills`,
+  `Requirements`.
+- **Diagrams:** top-down state diagrams expose phases and phase-level rework.
+  Use composites for multi-activity phases; keep simple loops flat.
+- **Adapters:** map capabilities and semantics rather than copy provider
+  methods. Use `Capabilities` and `Composition`; conditional tables use `When`,
+  `Capability`, `Result`. Live tool schemas own host arguments.
+- **Entrypoints:** repository/package/docs README and AGENTS use `Overview` then
+  `Layout`: descriptive `text` trees with `#` descriptions. Expand grouping
+  folders until named packages, components or skills are visible; stop before
+  their internals. Add links selectively where they help in context, with
+  accurate labels.
+- **Selection:** layouts expose functional owners and non-obvious entrypoints,
+  not a file inventory. Omit routine CI, community files and packaging plumbing
+  unless they are the subject; do not repeat the tree as another index.
+
+## Code Review
+
+For metadata changes, verify catalogue paths, matching manifest identities,
+skill discovery and the shared release version. Read changed skills with their
+selected references; check links and affected decisions.
+
+## Work Tracking
+
+- **Project:**
+  [V41e Agents & Plugins](https://github.com/users/v41e/projects/2)
 
 ## Guardrails
 
-- Keep private information, credentials, and personal knowledge maps out of this
-  public repository.
-- Treat marketplace and plugin distribution changes as supply-chain changes.
-- Keep implementations and plugin-specific guidance inside the owning plugin.
-- Preserve unrelated worktree changes.
-- Do not release, publish, mutate external systems, or run destructive commands
-  unless the user explicitly requests it.
+- Keep private information, credentials, personal knowledge maps and private
+  evaluation fixtures out of this public repository.
+- Treat distribution changes as supply-chain changes. Portable skills own
+  behavior; client metadata adapts discovery/interface, and optional providers
+  retain their methods and checkpoints.
+- Keep plugin guidance and resources inside their owning package. Preserve
+  unrelated worktree changes.
+- External mutations, destructive actions and publication need the user's
+  applicable authority.

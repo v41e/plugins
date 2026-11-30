@@ -1,36 +1,31 @@
 # GitHub Adapter
 
+Find the smallest relevant contract, coordination or delivery evidence.
+
 ## Capabilities
 
 | When | Capability | Result |
 | ---- | ---------- | ------ |
-| The work contract is needed | Issue | Shaping, decisions, and approved specification or plan snapshots |
-| Coordination state is needed | Project item | Status interpreted from verified metadata or repository policy |
-| Delivery evidence is needed | Pull request | Verification, deviations, and review |
+| Work contract is needed | Issue and relevant comments | Problem, decisions and accepted spec/plan snapshots |
+| Coordination state is needed | Existing Project item | State interpreted from verified metadata/policy |
+| Delivery evidence is needed | Existing PR, checks/reviews | Verification, deviations and observed delivery |
 
-## Evidence Resolution
+## Composition
 
-1. Follow an explicitly named issue or pull request regardless of state.
-2. Otherwise read the repository-root `Work Tracking` section when present. If
-   the section or Project declaration is absent, or it declares no Project,
-   search repository-scoped open issues when useful. Missing tracking context is
-   not evidence that no work exists.
-3. Resolve the current repository from its remote. In a cross-repository
-   Project, filter items to that repository before loading their content.
-4. Resolve Project status semantics from Project metadata or repository policy.
-   Exclude an item only when its status unambiguously means completed. When the
-   meaning is unclear, retain it and report its state as unknown. Keep closed
-   repository work excluded unless an exception below applies.
-5. For a tracked-work state question, hydrate only the linked Issue, its current
-   Project item, and any linked pull request needed to establish shaping,
-   coordination, and delivery state.
-6. Otherwise hydrate the strongest matching issue or pull request. If several
-   remain plausible, return compact pointers before loading bodies and comments.
-7. Load completed or archived history only when explicitly named, directly
-   depended upon, or needed to explain current durable truth.
-8. After completed delivery, inspect the relevant current code, tests, or
-   repository docs when the question asks for current truth rather than history.
+Follow explicitly named Issues/PRs regardless of state. Otherwise use the
+repository-root Work Tracking declaration when present; absent tracking context
+is not evidence that no work exists. Search repository-scoped open work when
+useful. In a cross-repository Project, filter to the exact repository first.
 
-## Boundary Semantics
+Resolve status meanings from metadata/policy. Exclude completed work only when
+that meaning is unambiguous; unknown state remains visible. Read completed or
+archived history when explicitly named, directly depended upon, or needed to
+explain current durable truth.
 
-Code, tests, and repository docs remain durable truth.
+For work-state questions, read only the owning Issue, current Project item and
+linked PR needed for the judgment. Otherwise select the strongest match; when
+ambiguous, return compact pointers before loading many bodies/comments. Missing
+or capped discovery remains Unknown/Partial.
+
+After delivery, verify current behavior against code, tests or owned docs when
+that is the question; historical records alone do not establish current truth.

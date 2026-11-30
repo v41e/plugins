@@ -2,29 +2,33 @@
 
 ## Overview
 
-Iter supports iteration: understand current work, maintain it, track evidence,
-and coordinate authorized tasks. Engineering methods stay with the owning
-project context and installed methods such as EGM and Superpowers.
+Iter guides engineering work from idea to delivery, with supporting briefs and
+authorized project dispatch.
 
-## Structure
+## Layout
 
-- [`skills/`](skills/): instruction-driven skills:
-  - [`brief/`](skills/brief/): read-only status, plan, and retrospective
-  - [`track/`](skills/track/): work contracts, approvals, and evidence gates
-  - [`maintain/`](skills/maintain/): bounded engineering or documentation
-    maintenance
-  - [`orchestrate/`](skills/orchestrate/): authorized sequential project
-    dispatch
-  - [`using/`](skills/using/): skill selection
-- [`docs/`](docs/): workflow boundaries and integration guidance
-- [`plugin.json`](plugin.json): portable package identity
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json): Codex discovery and
-  interface
-- [`AGENTS.md`](AGENTS.md): package operating contract
+```text
+└── skills/
+    ├── ideate/SKILL.md       # iter:ideate — capture, explore and park
+    ├── deliver/SKILL.md      # iter:deliver — advance engineering work
+    ├── brief/SKILL.md        # iter:brief — status, focus and retrospective
+    ├── orchestrate/SKILL.md  # iter:orchestrate — authorized project dispatch
+    └── using/SKILL.md        # iter:using — choose a capability
+```
 
 ## Quickstart
 
-Install `iter` from the `v41e` marketplace in a compatible client and reload its
-plugins. Invoke the matching skill; use `iter:using` when unsure.
+Install `iter@v41e` and reload. Start with [Using](skills/using/SKILL.md), or
+invoke [Ideate](skills/ideate/SKILL.md), [Deliver](skills/deliver/SKILL.md),
+[Brief](skills/brief/SKILL.md) or [Orchestrate](skills/orchestrate/SKILL.md).
 
-Daily, weekly, and monthly are brief cadences, not separate skills.
+## Invocation Examples
+
+| Intent | Example prompt |
+| ------ | -------------- |
+| Capture only | Use `iter:ideate` to park this idea. No exploration or implementation. |
+| Explore an idea | Use `iter:ideate` with `egm:egm-brainstorm` to explore this idea, then park it. |
+| Start a feature | Use `iter:deliver`'s Feature workflow for Issue #123, EGM for needed design/planning and Superpowers for execution. Stop at required human checkpoints. |
+| Diagnose a bug | Use `iter:deliver`'s Bug workflow for this failure. Diagnose only; do not fix or publish. |
+| Resume accepted work | Resume `iter:deliver` for Issue #123 from the accepted plan. Implement locally; no commit or publication. |
+| One provider step | Use `egm:egm-draft` to turn this accepted concept into a specification. Stop there. |

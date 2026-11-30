@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "iter",
   "version": "1.6.0",
-  "description": "Brief project work, track contracts and evidence, maintain authorized changes, or explicitly dispatch project-owned tasks.",
+  "description": "Compose engineering loops from ideas to reviewed outcomes using selected providers; prepare read-only briefs or explicitly dispatch project work.",
   "author": {
     "name": "v41e",
     "url": "https://github.com/v41e"
@@ -12,7 +12,7 @@
   "license": "MIT",
   "keywords": [
     "iteration",
-    "tracking",
+    "engineering",
     "maintenance",
     "orchestration"
   ]

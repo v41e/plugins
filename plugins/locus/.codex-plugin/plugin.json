@@ -1,7 +1,7 @@
 {
   "name": "locus",
   "version": "1.6.0",
-  "description": "Find authoritative content and write verified knowledge in its proper owner.",
+  "description": "Find information and place, publish or preserve it in its proper owner.",
   "author": {
     "name": "v41e",
     "url": "https://github.com/v41e"
@@ -17,12 +17,12 @@
   "skills": "./skills/",
   "interface": {
     "displayName": "Locus",
-    "shortDescription": "Find content and write it in its proper owner.",
-    "longDescription": "Locus locates authoritative sources and places verified knowledge in the right entrypoint, instructions, documentation, or vault note. It supplies concise structural templates while preserving the caller's writing style.",
+    "shortDescription": "Find, place and preserve information in its owner.",
+    "longDescription": "Find authoritative sources and place, publish or preserve information through native tools. Keep provider formats and supplied decisions; authoring methods and engineering progress stay with their owners.",
     "developerName": "v41e",
     "defaultPrompt": [
-      "Find the authoritative source for this topic.",
-      "Reconcile this knowledge in its proper owner."
+      "Use locus:find to locate the authoritative source for [topic].",
+      "Use locus:write to place [information] in [destination] and verify the result."
     ],
     "websiteURL": "https://github.com/v41e/plugins/tree/main/plugins/locus",
     "privacyPolicyURL": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement",

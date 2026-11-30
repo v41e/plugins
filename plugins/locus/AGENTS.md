@@ -2,53 +2,31 @@
 
 ## Overview
 
-This directory is the portable Agent Plugins v1 package root. Skills own shared
-workflow behavior; client metadata only adapts package discovery.
+Locus supports information discovery, placement and preservation.
 
-## Structure
+## Layout
 
-- [`skills/`](skills/): instruction-driven skills:
-  - [`find/`](skills/find/): owned-knowledge and active-work discovery
-  - [`write/`](skills/write/): content ownership, reconciliation, and templates
-  - [`using/`](skills/using/): capability explanation and routing
-- [`docs/`](docs/): configuration documentation
-- [`examples/`](examples/): generic, publishable examples:
-  - [`knowledge-map/`](examples/knowledge-map/): discovery-map starting point
-- [`plugin.json`](plugin.json): portable package identity
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json): Codex discovery and
-  interface
-- [`README.md`](README.md): human-facing package overview
-
-## Tech Stack
-
-- **Packaging**:
-  [Agent Plugins v1.0.0](https://raw.githubusercontent.com/agentplugins/agent-plugins-spec/refs/heads/main/spec/1.0.0.md)
-  in `plugin.json`; consult when changing portable metadata or package layout.
-- **Instructions**: Markdown [Agent Skills](https://agentskills.io/llms.txt);
-  use the agent index when changing skill format or resource-loading guidance.
-- **Codex compatibility**:
-  [Plugin format](https://developers.openai.com/plugins/build/plugins) in
-  `.codex-plugin/plugin.json`; consult when changing skill discovery or
-  interface metadata.
-
-## Checks
-
-Read changed skills with their references; check routing, authorization, and
-completion boundaries. For template changes, compare the target reference,
-matching [templates](skills/write/assets/templates/), and resulting document
-ownership and structure.
+```text
+├── skills/
+│   ├── find/SKILL.md   # locus:find — locate authoritative sources
+│   ├── write/SKILL.md  # locus:write — place and preserve information
+│   └── using/SKILL.md  # locus:using — choose a capability
+└── examples/
+    └── knowledge-map/  # Generic discovery-map starting point
+```
 
 ## Guardrails
 
-- Keep shared behavior client-independent and instruction-driven.
-- Keep client-specific metadata limited to discovery and interface adaptation.
-- Treat map entries as discovery leads; selected destinations and their nearest
-  instructions own current facts.
-- Prefer short skill entrypoints with progressively loaded references.
-- Add a deterministic runtime only when instructions cannot reliably perform the
-  required operation.
-- Keep examples and templates generic and safe to publish.
-- README and AGENTS own entrypoints and instructions; topic docs own
-  explanations.
-- Locus owns content placement and structure; preserve the caller's writing
-  style.
+- **[Discovery](skills/find/SKILL.md):** map entries are leads; destinations and
+  their nearest instructions own current facts.
+- **[Placement](skills/write/SKILL.md):** preserve caller style and
+  provider-native bodies. Keep engineering approval/progress with the caller or
+  Iter.
+- **Preservation:** load Write's artifact protocol before synchronization or
+  retirement. Verify meaningful preservation and independent retention before
+  provider cleanup; retain active, conflicted and unsynced copies.
+- **Templates:** keep instruction references, matching assets and resulting
+  document ownership consistent.
+- **Ownership:** README/AGENTS own entrypoints/instructions; topic pages own
+  explanation. Keep optional maps as discovery, not a required knowledge or
+  work-state database.

@@ -1,33 +1,26 @@
 # V41e Plugins
 
-Public Agent Plugins and Codex marketplace metadata for v41e.
-
 ## Overview
 
-The marketplace distributes three independently installable plugins:
+Public Agent Plugins and Codex marketplace metadata for v41e. The marketplace
+distributes three independently installable plugins:
 
 | Plugin | Purpose |
 | ------ | ------- |
-| [Locus](plugins/locus/README.md) | Find authoritative content and write knowledge in its proper owner. |
-| [Iter](plugins/iter/README.md) | Brief project work, track its evidence, maintain authorized changes, or dispatch project-owned tasks. |
-| [Forma](plugins/forma/README.md) | Design code structure and refactor existing code with practical maintainability guidance. |
+| [Locus](plugins/locus/README.md) | Find, place, publish and preserve information in its proper owner across local and connected surfaces. |
+| [Iter](plugins/iter/README.md) | Advance engineering loops from ideas to reviewed delivery; brief work or explicitly dispatch projects. |
+| [Forma](plugins/forma/README.md) | Inform structural code design, assessment and refactoring within the selected engineering method. |
 
-## Structure
+## Layout
 
-- [`plugins/`](plugins/): installable plugin packages:
-  - [`locus/`](plugins/locus/): Locus content ownership plugin
-  - [`iter/`](plugins/iter/): Iter work tracking and maintenance plugin
-  - [`forma/`](plugins/forma/): Forma code design and refactoring plugin
-- [`.agents/plugins/marketplace.json`](.agents/plugins/marketplace.json):
-  package discovery catalog
-- [`release-please-config.json`](release-please-config.json) and
-  [`.release-please-manifest.json`](.release-please-manifest.json): shared
-  release configuration and version
-- [`.github/workflows/`](.github/workflows/): repository checks and release
-  automation
-- [`ARCHITECTURE.md`](ARCHITECTURE.md): repository relationships and
-  distribution boundaries
-- [`AGENTS.md`](AGENTS.md): repository operating contract
+```text
+├── plugins/
+│   ├── locus/                        # Find, place and preserve information
+│   ├── iter/                         # Engineering loops, briefs and dispatch
+│   └── forma/                        # Code design, assessment and refactoring
+├── .agents/plugins/marketplace.json  # Installation catalogue
+└── ARCHITECTURE.md                   # Distribution and integration boundaries
+```
 
 ## Getting Started
 

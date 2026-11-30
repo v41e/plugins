@@ -2,26 +2,21 @@
 
 ## Overview
 
-Forma guides code design, maintainability assessment, and behavior-preserving
-refactoring. Shape connects a short diagnostic checklist to references covering
-23 smells, 66 techniques, and 22 patterns.
+Forma guides code design, maintainability assessment and behavior-preserving
+refactoring.
 
-## Structure
+## Layout
 
-- [`skills/`](skills/): instruction-driven skills:
-  - [`shape/`](skills/shape/): design, assessment, and refactoring
-    - [`references/`](skills/shape/references/): smells, techniques, and
-      patterns
-  - [`using/`](skills/using/): plugin orientation
-- [`plugin.json`](plugin.json): portable package identity
-- [`.codex-plugin/plugin.json`](.codex-plugin/plugin.json): Codex discovery and
-  interface
-- [`AGENTS.md`](AGENTS.md): package operating contract
+```text
+└── skills/
+    ├── shape/SKILL.md  # forma:shape — design, assess and refactor
+    └── using/SKILL.md  # forma:using — choose a capability
+```
 
 ## Quickstart
 
-Install `forma` from the `v41e` marketplace in a compatible client and reload
-its plugins. Invoke `forma:shape`; use `forma:using` for orientation.
+Install `forma@v41e` and reload. Start with [Using](skills/using/SKILL.md) or
+[Shape](skills/shape/SKILL.md).
 
 ## Sources
 

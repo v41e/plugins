@@ -10,7 +10,7 @@ agent client. It hosts no application service or shared execution runtime. The
 marketplace routes installation; each package owns its behavior and context.
 
 ```mermaid
-flowchart LR
+flowchart TB
   catalog["Marketplace catalog"] --> plugins["Plugin packages"]
   plugins --> client["Compatible agent clients"]
 ```
@@ -35,32 +35,33 @@ flowchart LR
   details remain inside its owning directory.
 - **Versioning**: every plugin manifest shares the repository version.
 
-Plugin-specific documentation stays inside the distributed package's `docs/`.
+Topic documentation, when needed, stays inside its owning package. Skill
+procedures and their references are self-contained.
 
 ### 2.3. Skill Contracts
 
-The implementation is Markdown following the
-[Agent Skills format](https://agentskills.io/llms.txt). Skills are callable
-entrypoints. Modes select alternative operations; workflows order lifecycle
-stages; stages identify required evidence and a transition gate. Each uses
-`Purpose`, `Input`, `Workflow`, `Output`, and `Rules`, with routing inside the
-relevant section. Using skills are concise inventories of purpose, skills, and
-requirements.
+Skills are callable instruction entrypoints with workflows and conditional
+references. The [authoring conventions](AGENTS.md#code-style) own their format
+and loading policy. Provider methods retain their internal steps and gates.
 
-Platform adapters map logical concepts to concrete tools, commands, and remote
-surfaces. Integration adapters map observed conditions to installed skills.
-Conditional capability tables use `When`, `Capability`, and `Result`; schemas
-and inventories keep columns appropriate to their content. Mappings preserve the
-selected operation's scope and approval gates. Target references describe
-destination structure and templates.
+Platform adapters map concepts to native operations; integration adapters
+compose available skills. Write owns destination instructions and templates.
 
-Locus owns content placement and discovery. Iter owns work records and gates,
-repository briefs, bounded maintenance runs, and explicitly requested sequential
-project-task dispatch. Forma supplies code-design and refactoring guidance
-through Shape's design/refactor modes and skill-local references; Using
-introduces the plugin. The owning project context and installed engineering
-skills supply implementation and review methods. All three packages remain
-independently installable.
+Locus owns information discovery, ownership, placement and preservation across
+local and connected surfaces. Write handles native publication/sync, artifact
+identity/provenance, reconciliation and safe retirement through conditional
+references. Iter owns engineering loops: current state, feedback, next unmet
+need and requested stop. It records material work transitions and delegates
+information preservation; a preservation receipt does not establish engineering
+completion. Deliver links feature, task, bug, engineering maintenance and native
+delivery workflows. Brief shares one evidence workflow across status,
+focus-planning and retrospective questions. Repository CI owns automated
+releases. Forma supplies optional structural guidance: Design and Assess share a
+judgment workflow; Refactor preserves behavior through change/proof. Shape owns
+the catalogue; Using introduces the plugin. Selected providers and the owning
+repository retain their methods, checkpoints and delivery policy. All three
+packages remain independently installable through available native or equivalent
+capabilities when an optional integration is absent.
 
 ## 3. Data Stores
 
@@ -71,10 +72,10 @@ remain in their selected destinations, GitHub, or the host client.
 
 - **GitHub**: hosts distribution, CI, and releases. Skills also use GitHub tools
   or the CLI for Issues, Projects, and pull requests; the
-  [Iter tracking adapter](plugins/iter/skills/track/references/platforms/github.md)
+  [Locus preservation adapter](plugins/locus/skills/write/references/platforms/github.md)
   and
-  [Iter maintenance adapter](plugins/iter/skills/maintain/references/platforms/github.md)
-  define the applicable mappings and write boundaries.
+  [Iter workflow mapping](plugins/iter/skills/deliver/references/platforms/github.md)
+  separate information operations from engineering progress and action grants.
 - **Codex desktop**: Iter's skill-local
   [Brief mapping](plugins/iter/skills/brief/references/harnesses/codex.md) and
   [Orchestrate adapter](plugins/iter/skills/orchestrate/references/harnesses/codex.md)

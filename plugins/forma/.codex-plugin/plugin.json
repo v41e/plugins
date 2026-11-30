@@ -18,7 +18,7 @@
   "interface": {
     "displayName": "Forma",
     "shortDescription": "Shape clear, maintainable code.",
-    "longDescription": "Design, assess, or refactor code with Shape's concise checklist and linked problem/solution entries. Using introduces the plugin.",
+    "longDescription": "Design or assess code structure, or refactor with behavior-preserving verification. Shape loads relevant smells, techniques and patterns; Using introduces Forma.",
     "developerName": "v41e",
     "defaultPrompt": [
       "Use forma:shape to design code structure for [requirement].",
