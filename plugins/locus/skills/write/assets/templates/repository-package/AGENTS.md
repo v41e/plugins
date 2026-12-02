@@ -14,13 +14,15 @@ Inherit root policy; the sections below add only meaningful local differences. -
 <!-- Show named capabilities beneath actual containers, then stop. For plugins,
 list skills/<name>/SKILL.md entries without their references/assets. Adapt these
 illustrative paths. Keep useful links beside relevant usage or instructions;
-exact paths in Layout suffice without linking every capability. -->
+exact paths in Layout suffice without linking every capability.
+If a child README/AGENTS or equivalent entrypoint describes its own layout,
+show that directory and its purpose only; leave descendants to the child layout. -->
 
 ```text
 ├── <source>/
-│   ├── <capability-a>/  # Named functional owner
-│   └── <capability-b>/  # Distinct functional owner
-└── <docs>/             # Local domain explanations when relevant
+│   ├── <capability-a>/ ## Named functional owner
+│   └── <capability-b>/ ## Distinct functional owner
+└── <docs>/ ## Local domain explanations when relevant
 ```
 
 ## Tech Stack

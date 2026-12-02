@@ -17,8 +17,9 @@
   reorganization.
 - **Overview:** vault/lane purpose, audience and placement boundary.
 - **Layout:** second README/AGENTS section. Use a shallow, descriptive,
-  non-exhaustive `text` tree of actual lanes/topic owners with `#` descriptions.
-  Skip routine files unless they explain a meaningful boundary.
+  non-exhaustive tree of actual lanes/topic owners following the
+  [layout convention](../diagrams.md#rules). Skip routine files unless they
+  explain a meaningful boundary.
 - **Links:** put useful owner/source links in the boundary or instruction they
   explain; omit mechanical links immediately below the tree.
 - **Root:** README explains purpose and placement; AGENTS owns shared editing,

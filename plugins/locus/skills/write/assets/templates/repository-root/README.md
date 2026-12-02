@@ -12,13 +12,15 @@ unsupported or redundant headings, unused examples and authoring notes. -->
 
 <!-- Expand grouping folders until named functional owners are visible; stop
 before their internals. Adapt illustrative names to actual paths. Omit routine
-CI/community files; link owners in their relevant context. -->
+CI/community files; link owners in their relevant context.
+If a child README/AGENTS or equivalent entrypoint describes its own layout,
+show that directory and its purpose only; leave descendants to the child layout. -->
 
 ```text
 ├── packages/
-│   ├── <package-a>/  # Named component and purpose
-│   └── <package-b>/  # Distinct component and purpose
-└── docs/             # Domain explanations
+│   ├── <package-a>/ ## Named component and purpose
+│   └── <package-b>/ ## Distinct component and purpose
+└── docs/ ## Domain explanations
 ```
 
 ## Getting Started

@@ -10,11 +10,11 @@ shared packaging and contribution guidance; each package owns its skills.
 
 ```text
 ├── plugins/
-│   ├── locus/                        # Find, place and preserve information
-│   ├── iter/                         # Engineering loops, briefs and dispatch
-│   └── forma/                        # Code design, assessment and refactoring
-├── .agents/plugins/marketplace.json  # Installation catalogue
-└── ARCHITECTURE.md                   # Distribution and integration boundaries
+│   ├── locus/ ## Find, place and preserve information
+│   ├── iter/ ## Engineering loops, briefs and dispatch
+│   └── forma/ ## Code design, assessment and refactoring
+├── .agents/plugins/marketplace.json ## Installation catalogue
+└── ARCHITECTURE.md ## Distribution and integration boundaries
 ```
 
 ## Tech Stack
@@ -51,9 +51,12 @@ rerun the check.
   methods. Use `Capabilities` and `Composition`; conditional tables use `When`,
   `Capability`, `Result`. Live tool schemas own host arguments.
 - **Entrypoints:** repository/package/docs README and AGENTS use `Overview` then
-  `Layout`: descriptive `text` trees with `#` descriptions. Expand grouping
+  `Layout`: descriptive `text` trees with `path/ ## description`, one space
+  before and after `##`, and no description-column padding. Expand grouping
   folders until named packages, components or skills are visible; stop before
-  their internals. Add links selectively where they help in context, with
+  their internals. When a child README/AGENTS or equivalent entrypoint describes
+  its own layout, list that directory and its purpose; leave its descendants to
+  the child layout. Add links selectively where they help in context, with
   accurate labels.
 - **Selection:** layouts expose functional owners and non-obvious entrypoints,
   not a file inventory. Omit routine CI, community files and packaging plumbing
