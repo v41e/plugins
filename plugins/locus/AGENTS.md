@@ -8,11 +8,11 @@ Locus supports information discovery, placement and preservation.
 
 ```text
 ├── skills/
-│   ├── find/SKILL.md   # locus:find — locate authoritative sources
-│   ├── write/SKILL.md  # locus:write — place and preserve information
-│   └── using/SKILL.md  # locus:using — choose a capability
+│   ├── find/SKILL.md ## locus:find — locate authoritative sources
+│   ├── write/SKILL.md ## locus:write — place and preserve information
+│   └── using/SKILL.md ## locus:using — choose a capability
 └── examples/
-    └── knowledge-map/  # Generic discovery-map starting point
+    └── knowledge-map/ ## Generic discovery-map starting point
 ```
 
 ## Guardrails

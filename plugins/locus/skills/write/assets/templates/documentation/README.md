@@ -10,10 +10,12 @@ unsupported or redundant headings, unused examples and authoring notes. -->
 ## Layout
 
 <!-- Illustrative boundaries only: use actual relevant paths; omit missing or
-routine entries. Preserve established names. -->
+routine entries. Preserve established names.
+If a child README/AGENTS or equivalent entrypoint describes its own layout,
+show that directory and its purpose only; leave descendants to the child layout. -->
 
 ```text
-└── <topic>.md  # Subject and intended reader
+└── <topic>.md ## Subject and intended reader
 ```
 
 ## Quickstart

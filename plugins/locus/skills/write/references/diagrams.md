@@ -28,6 +28,16 @@ Choose a view that explains the question; keep it beside its owning explanation.
   when possible; parsing alone proves no layout or host compatibility. Use a
   simpler supported view when necessary. Consult the selected type's syntax, not
   every manual.
-- **Layout:** use a fenced `text` tree with `├──`, `└──`, `│` and `#`
-  descriptions. Show actual relevant paths; put useful clickable owner links
+- **Layout:** follow
+  [Mermaid TreeView](https://mermaid.js.org/syntax/treeView.html) with
+  meaningful hierarchy indentation or box-drawing characters (`├──`, `└──`,
+  `│`). Write inline descriptions as `my-path/ ## my description`, with exactly
+  one space before and after `##`; do not pad paths to align descriptions. Keep
+  fenced `text` trees as the compatible default. Use a `mermaid` fence starting
+  with `treeView-beta` only after verifying support in the intended host;
+  TreeView is beta. Show actual relevant paths; put useful clickable owner links
   beside the tree. Avoid duplicate maps or invented folders.
+- **Depth:** when a child directory has its own README, AGENTS or equivalent
+  entrypoint describing its layout, list that directory and its purpose, then
+  stop. The child layout owns its descendants; do not repeat them in the parent
+  tree. Expand grouping folders only far enough to expose the named owners.

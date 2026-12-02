@@ -12,16 +12,18 @@ the fuller purpose and placement explanation. -->
 ## Layout
 
 <!-- Illustrative boundaries only: use actual relevant paths; omit missing or
-routine entries. Preserve established names. -->
+routine entries. Preserve established names.
+If a child README/AGENTS or equivalent entrypoint describes its own layout,
+show that directory and its purpose only; leave descendants to the child layout. -->
 
 ```text
-├── inbox/      # Capture and reconciliation
-├── projects/   # Bounded outcomes
-├── areas/      # Continuing responsibilities
-├── resources/  # Reusable knowledge
-├── archives/   # Retained inactive material
-├── system/     # Templates and views
-└── docs/       # Vault explanations
+├── inbox/ ## Capture and reconciliation
+├── projects/ ## Bounded outcomes
+├── areas/ ## Continuing responsibilities
+├── resources/ ## Reusable knowledge
+├── archives/ ## Retained inactive material
+├── system/ ## Templates and views
+└── docs/ ## Vault explanations
 ```
 
 ## Guardrails

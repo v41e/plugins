@@ -11,9 +11,10 @@
 
 - **Overview:** scope, audience and distinction from package-local owners.
 - **Layout:** second section in new/structurally refreshed README/AGENTS. Use a
-  descriptive `text` tree with `#` descriptions. Name the actual topic owners,
-  expanding grouping folders when needed; stop before topic internals. Omit
-  routine entrypoint/maintenance files rather than hiding topics behind `docs/`.
+  descriptive tree following the [layout convention](../diagrams.md#rules). Name
+  the actual topic owners, expanding grouping folders when needed; stop before
+  topic internals. Omit routine entrypoint/maintenance files rather than hiding
+  topics behind `docs/`.
 - **Links:** keep useful source/owner links beside the claim or instruction they
   support, with labels matching the destination. Exact Layout paths suffice
   without links for every entry. No mechanical links or duplicated tree below

@@ -13,9 +13,14 @@
   paragraph. Explain what it does and when to use it; a skill inventory, routing
   instruction or Using link does not replace that explanation.
 - **Layout:** second section in new/structurally refreshed README/AGENTS. Use a
-  descriptive `text` tree with `#` descriptions. Expand grouping folders until
-  named packages, plugins, components or skills are visible; stop before their
-  internals. `packages/` or `skills/` alone is not a useful capability map.
+  descriptive tree following the [layout convention](../diagrams.md#rules).
+  Expand grouping folders until named packages, plugins, components or skills
+  are visible; stop before their internals. A child README/AGENTS or equivalent
+  entrypoint that describes its own layout owns that subtree: show the child
+  directory and purpose in the parent, without repeating descendants. For
+  example, root lists `packages/package-a/`; the package README lists `src/`,
+  `test/` and relevant configuration. `packages/` or `skills/` alone is not a
+  useful capability map.
 - **Selection:** show functional owners, meaningful docs and non-obvious
   entrypoints. Omit routine CI, community files, manifests, tests and generated
   output unless they are the subject. Keep the map selective, not exhaustive.
