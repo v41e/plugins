@@ -1,66 +1,50 @@
-# <!-- Package Or Plugin Name -->
+# Package or Plugin Name
 
-<!-- Adapt verified local content; preserve useful established sections. Remove
-unsupported or redundant headings, unused examples and authoring notes. -->
+Use `<package>` to `<complete a task>` in `<application or runtime>`.
 
-## Overview
-
-<!-- Explain what this package or plugin does, who it serves and when to use it in
-1-3 sentences. Include its type or runtime only when meaningful to consumers.
-Keep this purpose distinct from its Layout or usage routing. -->
+<!-- Use the package or plugin name as the title. Describe the audience and
+purpose in one to three sentences. Adapt the examples to actual owners.
+Preserve useful local sections and remove unsupported headings, unused examples,
+placeholders, and authoring notes. -->
 
 ## Layout
 
 <!-- Show named capabilities beneath actual containers, then stop. For plugins,
-list skills/<name>/SKILL.md entries without their references/assets. Adapt these
-illustrative paths. Keep useful links beside relevant usage; exact paths in
-Layout suffice without linking every capability.
-If a child README/AGENTS or equivalent entrypoint describes its own layout,
-show that directory and its purpose only; leave descendants to the child layout. -->
+show the skill folders under skills/ and stop there. Link to skills/<name>/
+where the usage example benefits from navigation. Adapt the paths below.
+Describe each owner's role.
+Use one local Layout in place of Structure. Avoid a duplicate inventory.
+Show each child with its own layout by name and purpose only. -->
 
 ```text
 ├── <source>/
-│   ├── <capability-a>/ ## Named functional owner
-│   └── <capability-b>/ ## Distinct functional owner
-└── <docs>/ ## Local domain explanations when relevant
+│   ├── <capability-a>/ ## <Role>
+│   └── <capability-b>/ ## <Role>
+└── <docs>/ ## Package guides
 ```
 
-## Quickstart
+## Getting Started
 
-<!-- Shortest real first use: a library call, CLI invocation, service startup
-or plugin installation/use. Include necessary prerequisites, setup and working
-directory; verification only when needed to reach that first result. Preserve
-useful existing instructions, but do not substitute a build/test/check inventory
-for usage. Remove steps that do not apply. -->
+<!-- Walk the reader through one real task in a short numbered list. Link the
+relevant sources at each step. Replace the sample command and input with a
+verified example. For a library, show a minimal import and call. For a service,
+show how to reach it after startup. For a plugin, show installation and use.
+Include prerequisites, setup, and the working directory. Leave build, test,
+and check inventories in AGENTS. Omit steps that do not apply. -->
 
-<!-- Example shape for a CLI; replace it with the real library/service/plugin
-first-use path. Keep only steps needed to reach a useful result:
-Prerequisite: <supported runtime/tool and necessary credentials or input>.
-Run from <working directory>:
-```sh
-<verified install or setup command, if required>
-<verified invocation using a small representative input>
-```
-Expected result: <observable output or running behavior>.
-For a library, show a minimal import/call instead; for a plugin, show its actual
-installation and first invocation. A build command alone is not first use. -->
+1. Open a terminal in `<working directory>` and complete `<required setup>`.
 
-<!-- Fill the shortest actual use path; omit setup when none is required. -->
-
-1. **Prepare:**
-   <!-- Necessary prerequisite/install/setup and working directory. -->
-
-2. **Use:**
+2. Run the command with a representative input.
 
    ```sh
-   <!-- Verified first invocation with representative input. -->
+   your-command sample-input
    ```
 
-   <!-- Replace the shell block with a minimal import/call for a library. -->
-
-3. **Result:** <!-- Observable useful output or running behavior. -->
+3. Check that the command returns `<expected result>`.
 
 ## Configuration
+
+Set `<option>` to `<value>` when `<condition>`.
 
 <!-- Optional: link the verified configuration owner, including an existing
 CONFIGURATION.md. Keep names, defaults, constraints and examples in that owner;
@@ -68,5 +52,15 @@ preserve setup needed for first use. Omit when no relevant configuration exists.
 
 <!-- Example shape, only when the owner exists:
 See [Configuration](<local configuration path>) for required values, defaults
-and operational constraints. Mention a required first-use value in Quickstart;
-do not duplicate the configuration reference here. -->
+and operational constraints. Include required values in Getting Started.
+Keep the full reference with its owner. -->
+
+## Work Tracking
+
+<!-- Omit this section unless the package has a distinct tracking owner.
+Replace the example and link the resource name when a verified URL is available.
+Link inherited tracking only when it resolves in this distribution. -->
+
+| Type | Resource | Use for |
+| ---- | -------- | ------- |
+| Issue tracker | SDK backlog | Package bugs and feature requests |

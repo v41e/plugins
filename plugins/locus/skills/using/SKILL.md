@@ -1,35 +1,26 @@
 ---
 name: using
-description: Choose how to find information or place, publish and preserve it in its proper owner.
+description: Use when choosing between Locus discovery, content placement, and work artifact preservation.
 ---
 
 # Using Locus
 
-## Purpose
-
-Find information and place it according to scope, authority and useful lifetime.
-Locus owns location, reconciliation and preservation; writing style, specialized
-authoring and engineering methods stay with their owning capabilities.
-
-## Skills
+Start with discovery when the owner is unclear. Otherwise, choose by action.
 
 | Skill | Use for |
 | ----- | ------- |
-| `locus:find` | Read-only discovery of information, sources, owners, work context or placement advice |
-| `locus:write` | Place, reconcile, publish or synchronize instructions, durable explanations and temporary work artifacts |
+| `locus:find` | Locate sources, verify work context, or advise on placement without writing. |
+| `locus:write` | Place or reconcile content. Use its Artifact workflow to preserve, sync, or retire work artifacts. |
 
-For requested action, use the matching skill. Find first when the owner or
-evidence is unclear. Write uses conditional artifact-preservation guidance for
-synchronization and retirement; a supplied field-only edit can use native tools
-directly without a new workflow.
+Authorized field-only edits with supplied values can use native tools directly.
+The caller or Iter owns engineering progress, approval, and completion.
 
 ## Requirements
 
-No setup, runtime or maintained status database is required. Repository
-instructions and declared owners supply local context. A knowledge map and
-GitHub access are optional discovery sources. Authorized publication uses the
-destination's available native connector or CLI and meaningful read-back;
-missing write access leaves a pending result with useful local content retained.
-Templates target Markdown files; other tools keep their native formats and
-specialized authoring methods. Iter or the caller owns engineering progress,
-approval and completion decisions.
+- **Discovery** uses local instructions and declared owners. Knowledge maps and
+  GitHub are optional. No setup, runtime, or status database is required.
+- **Publication** requires authority, native access, and meaningful read-back.
+  If access is missing, retain useful content locally and report publication as
+  pending.
+- **Format** follows the destination's tools and the caller's style. Markdown
+  templates apply only to Markdown files.

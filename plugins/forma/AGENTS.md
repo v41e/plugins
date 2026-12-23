@@ -1,20 +1,11 @@
 # Forma Agents
 
-## Overview
-
-Forma provides structural code design, assessment and refactoring guidance.
-
-## Layout
-
-```text
-└── skills/
-    ├── shape/SKILL.md  # forma:shape — design, assess and refactor
-    └── using/SKILL.md  # forma:using — choose a capability
-```
+Use the [README](README.md) for plugin context and [Layout](README.md#layout)
+for ownership.
 
 ## Guardrails
 
-- **Catalogue:** verify source links and coverage when changing guidance: 23
+- **Catalog:** verify source links and coverage when changing guidance: 23
   smells, 66 techniques and 22 patterns. Use unique `## Entry` headings with
   `### Problem` and `### Solution`; link entries rather than repeated subsection
   names.

@@ -1,7 +1,5 @@
 # Work Artifact Preservation
 
-## Purpose
-
 Preserve supplied artifact content and provenance through publication/sync,
 local retention and eligible working-copy retirement.
 
@@ -16,68 +14,35 @@ can identify the source before a remote record exists.
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Capture {
-        direction TB
-        state "Existing identity and predecessor" as Capture_1
-        state "Supplied body and reviewed target" as Capture_2
-        [*] --> Capture_1
-        Capture_1 --> Capture_2
-        Capture_2 --> [*]
-    }
-
-    state Reconcile {
-        direction TB
-        state "Current record, predecessor and local copy" as Reconcile_1
-        state "Compatible record update or conflict" as Reconcile_2
-        [*] --> Reconcile_1
-        Reconcile_1 --> Reconcile_2
-        Reconcile_2 --> [*]
-    }
-
-    state Preserve {
-        direction TB
-        state "Native snapshot or independent local copy" as Preserve_1
-        state "Inspect uncertain write and verify read-back" as Preserve_2
-        [*] --> Preserve_1
-        Preserve_1 --> Preserve_2
-        Preserve_2 --> [*]
-    }
-
-    state Retire {
-        direction TB
-        state "Verified preservation and end of active use" as Retire_1
-        state "Remove eligible completed copies only" as Retire_2
-        [*] --> Retire_1
-        Retire_1 --> Retire_2
-        Retire_2 --> [*]
-    }
-
     [*] --> Capture
     Capture --> Reconcile
     Reconcile --> Reconcile: compatible changes to reconcile
     Reconcile --> [*]: unresolved conflict, content retained
-    Reconcile --> Preserve: safe authorized operation
-    Preserve --> Reconcile: current state changed
+    Reconcile --> Preserve: authorized
+    Preserve --> Reconcile: state changed
     Preserve --> [*]: pending, failed or still active, copies retained
     Preserve --> Retire: preservation verified and active use ended
     Retire --> [*]
 ```
 
-- **Capture:** resolve existing identity before creating another record. Make a
-  temporary copy only when useful, outside tracked source or in
-  provider-required scratch. Keep provider-native bodies, fields and existing
-  source/revision evidence.
-- **Reconcile:** compare the latest owning record, captured predecessor and
-  local content. Prefer append-only snapshots/conditional updates when
-  supported. Keep both sides of unresolved conflicts; never assume precedence.
-- **Preserve:** use authorized native connector/CLI operations and live schemas;
-  [GitHub](../platforms/github.md) is one platform mapping. After
-  timeout/failure or partial response, inspect destination/receipts for the same
-  identity/revision before retrying. Read back meaningful content, identity and
-  relationships.
-- **Retire:** remove only completed working copies whose useful content is
-  verifiably preserved and active use has ended. Keep unsynced, partial, failed,
-  conflicted and still-active copies; report their locations/reasons.
+1. **Capture**. Check the supplied body and reviewed target. Resolve any
+   existing identity and predecessor before creating another record. Make a
+   temporary copy only when useful, outside tracked source or in
+   provider-required scratch. Keep provider-native bodies, fields and existing
+   source/revision evidence.
+2. **Reconcile**. Compare the latest owning record, captured predecessor and
+   local content. Prefer append-only snapshots/conditional updates when
+   supported. Keep both sides of unresolved conflicts; never assume precedence.
+3. **Preserve**. Confirm the operation is safe and authorized. Keep an
+   independent local copy for local retention. For remote operations, use
+   authorized native connector/CLI operations and live schemas;
+   [GitHub](../platforms/github.md) is one platform mapping. After
+   timeout/failure or partial response, inspect destination/receipts for the
+   same identity/revision before retrying. Read back meaningful content,
+   identity and relationships.
+4. **Retire**. Remove only completed working copies whose useful content is
+   verifiably preserved and active use has ended. Keep unsynced, partial,
+   failed, conflicted and still-active copies; report their locations/reasons.
 
 Before provider cleanup, independently retain useful active/unsynced evidence
 outside deletion scope and verify its actual content. A symlink or source commit

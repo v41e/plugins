@@ -1,7 +1,5 @@
 # Forma
 
-## Overview
-
 Forma guides code design, maintainability assessment and behavior-preserving
 refactoring.
 
@@ -9,18 +7,23 @@ refactoring.
 
 ```text
 └── skills/
-    ├── shape/SKILL.md  # forma:shape — design, assess and refactor
-    └── using/SKILL.md  # forma:using — choose a capability
+    ├── shape/ ## forma:shape — design, assess and refactor
+    └── using/ ## forma:using — choose a capability
 ```
 
-## Quickstart
+## Getting Started
 
-Install `forma@v41e` and reload. Start with [Using](skills/using/SKILL.md) or
-[Shape](skills/shape/SKILL.md).
+1. Install `forma@v41e` and reload your client.
+2. Choose a mode with [Using](skills/using/) or ask [Shape](skills/shape/)
+   directly. For example, select two similar functions and ask “Use
+   `forma:shape` to assess whether these functions should share an
+   implementation. Leave the code unchanged.”
+3. Check how the recommendation accounts for each function's callers and the
+   cost of sharing code.
 
 ## Sources
 
-Names and catalogue coverage follow
+Names and catalog coverage follow
 [Refactoring.Guru](https://refactoring.guru/),
 [Fowler's Refactoring](https://martinfowler.com/books/refactoring.html), and
 [Design Patterns](https://www.informit.com/store/design-patterns-elements-of-reusable-object-oriented-software-9780201633610).

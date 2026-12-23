@@ -1,7 +1,5 @@
 # Knowledge Map Agents
 
-## Overview
-
 This private map inventories destinations that agents may inspect for relevant
 knowledge. It is a discovery entrypoint, not a knowledge base or a replacement
 for destination-owned facts.

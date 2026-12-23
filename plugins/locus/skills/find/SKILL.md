@@ -5,8 +5,6 @@ description: Use when authoritative information, its owner or read-only placemen
 
 # Find
 
-## Purpose
-
 Find the smallest verified source/owner set that answers the request, including
 placement advice based on scope, authority and useful lifetime.
 
@@ -20,49 +18,23 @@ instructions. A repository is optional.
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Locate {
-        direction TB
-        state "Selected source and owner" as Locate_1
-        state "Relevant instructions and candidates" as Locate_2
-        [*] --> Locate_1
-        Locate_1 --> Locate_2
-        Locate_2 --> [*]
-    }
-
-    state Verify {
-        direction TB
-        state "Read owned evidence" as Verify_1
-        state "Check facts and coverage" as Verify_2
-        [*] --> Verify_1
-        Verify_1 --> Verify_2
-        Verify_2 --> [*]
-    }
-
-    state Answer {
-        direction TB
-        state "Minimum useful pointers" as Answer_1
-        state "Limits and next action" as Answer_2
-        [*] --> Answer_1
-        Answer_1 --> Answer_2
-        Answer_2 --> [*]
-    }
-
     [*] --> Locate
     Locate --> Locate: another relevant lead
-    Locate --> Verify: candidates found
+    Locate --> Verify: candidate
     Locate --> Answer: discovery blocked or no candidate
-    Verify --> Locate: resolvable evidence gap within scope
+    Verify --> Locate: resolvable gap in scope
     Verify --> Answer: sufficient evidence or explicit limits
     Answer --> [*]
 ```
 
-- **Locate:** use the explicitly selected surface first, otherwise the current
-  owner. Follow relevant local `AGENTS.md` routing through matching children.
-- **Verify:** read owned evidence; distinguish implemented behavior, accepted
-  decisions, proposals and history. Follow relevant linked records regardless of
-  open/closed state.
-- **Answer:** stop at sufficient verified context. Repeat discovery only for a
-  relevant lead or resolvable gap in the original question.
+1. **Locate**. Use the explicitly selected surface first, otherwise the current
+   owner. Follow relevant local `AGENTS.md` routing through matching children.
+2. **Verify**. Check facts and coverage against owned evidence; distinguish
+   implemented behavior, accepted decisions, proposals and history. Follow
+   relevant linked records regardless of open/closed state.
+3. **Answer**. Return the minimum useful pointers, limits, and next action once
+   the context is sufficient. Repeat discovery only for a relevant lead or
+   resolvable gap in the original question.
 
 | When | Capability | Result |
 | ---- | ---------- | ------ |

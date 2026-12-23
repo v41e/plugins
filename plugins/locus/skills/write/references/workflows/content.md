@@ -1,7 +1,5 @@
 # Content
 
-## Purpose
-
 Edit the meaning, structure and navigation of durable information in its owner.
 
 ## Input
@@ -15,54 +13,37 @@ instructions.
 stateDiagram-v2
     direction TB
     [*] --> Resolve
-    state Resolve {
-        direction TB
-        state "Owner, sources and authority" as Resolve_Owner
-        state "Relevant guidance and template" as Resolve_Guidance
-        [*] --> Resolve_Owner
-        Resolve_Owner --> Resolve_Guidance
-        Resolve_Guidance --> [*]
-    }
-    state Reconcile {
-        direction TB
-        state "Edit meaning and structure" as Reconcile_Content
-        state "Keep contracts, sources and useful sections" as Reconcile_Preserve
-        [*] --> Reconcile_Content
-        Reconcile_Content --> Reconcile_Preserve
-        Reconcile_Preserve --> [*]
-    }
-    state Place {
-        direction TB
-        state "Authorized local or native write" as Place_Write
-        state "Inspect uncertain result" as Place_Inspect
-        [*] --> Place_Write
-        Place_Write --> Place_Inspect
-        Place_Inspect --> [*]
-    }
-    state Verify {
-        direction TB
-        state "Check facts, examples and navigation" as Verify_Content
-        state "Verified content or unresolved questions" as Verify_Result
-        [*] --> Verify_Content
-        Verify_Content --> Verify_Result
-        Verify_Result --> [*]
-    }
     Resolve --> Reconcile
     Reconcile --> Reconcile: resolvable content change
+    Reconcile --> [*]: advice or dry run
     Reconcile --> Place: requested write authorized
     Place --> Verify
     Verify --> Reconcile: correction or concurrent edit
     Verify --> [*]: verified result or pending state
 ```
 
-Load only relevant guidance:
+1. **Resolve**. Identify the owner, sources, scope, and write authority. Select
+   applicable guidance and templates from the table below.
+2. **Reconcile**. Edit meaning and structure against the sources. Preserve
+   contracts, useful sections, and source links. For advice or a dry run, return
+   the proposal here.
+3. **Place**. Perform the authorized local or native write. Inspect uncertain
+   results before retrying.
+4. **Verify**. Read back the result. Check facts, examples, and navigation
+   against the current owner. Report unresolved questions and pending changes.
+
+### Guidance
+
+Choose guidance by purpose. Project documentation mirrored to a shared drive
+still follows the project documentation guide. Load templates only for the
+Markdown entrypoints requested.
 
 | When | Reference |
 | ---- | --------- |
 | Scope, authority or useful lifetime is unclear | [Ownership](../ownership.md) |
-| Creating/refreshing repository entrypoints | [Repository instructions](../instructions/repository.md) |
-| Creating/refreshing documentation | [Documentation instructions](../instructions/documentation.md) |
-| Creating/refreshing vault content | [Vault instructions](../instructions/vault.md) |
+| Repository, package, or plugin entrypoints | [Repository instructions](../instructions/repository.md) |
+| Project documentation | [Documentation instructions](../instructions/documentation.md) |
+| Knowledge base entrypoints or notes, including shared drives, handbooks, and vaults | [Knowledge base instructions](../instructions/knowledge-base.md) |
 | A visual explains the information better | [Diagrams](../diagrams.md) |
 
 Other services keep their native formats and capabilities. Diagram choice is a
