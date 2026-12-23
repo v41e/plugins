@@ -22,42 +22,40 @@ flowchart TD
 
 ## 2. Core Components
 
-### 2.1. <!-- Component Name -->
+### 2.1. Component Name
 
-- **Technology:** <!-- Verified role/constraints and official source. -->
-- **Responsibility:** <!-- Owned behavior or state. -->
-- **Interactions:** <!-- Important reads, writes and calls. -->
+<!-- Replace the heading with the numbered name of each actual component. -->
+
+- **Technology** — `<role, constraints, and official source>`
+- **Responsibility** — `<owned behavior or state>`
+- **Interactions** — `<important reads, writes, and calls>`
 
 ## 3. Data Stores
 
 <!-- Actual persistence or local state; state explicitly when none exists. -->
 
-- **Technology:** <!-- Actual store and consequential constraints. -->
-- **Owner and purpose:** <!-- Component and retained state. -->
-- **Contract:**
-  <!-- Material schema, retention, migration or generation rules. -->
+- **Technology** — `<actual store and consequential constraints>`
+- **Owner and purpose** — `<component and retained state>`
+- **Contract** — `<schema, retention, migration, or generation rules>`
 
 ## 4. External Integrations / APIs
 
 <!-- Purpose, interaction method and owning contract. Include material trust,
 data-ownership and failure boundaries; keep source links beside each claim. -->
 
-- **<!-- Integration name -->:** <!-- Purpose and interaction method. -->
-- **Contract:** <!-- Verified API/owner link and relevant version. -->
-- **Boundary:**
-  <!-- Material trust, data ownership, timeout/failure behavior. -->
+- **`<integration name>`** — `<purpose and interaction method>`
+- **Contract** — `<verified API or owner link and relevant version>`
+- **Boundary** — `<trust, data ownership, timeouts, and failures>`
 
 ## 5. Deployment & Infrastructure
 
 <!-- Actual execution/distribution target, CI/CD and environments. Include only
 consequential operational constraints; state when no deployment exists. -->
 
-- **Execution/distribution:**
-  <!-- Host, device, registry or plugin delivery. -->
-- **CI/CD:** <!-- Actual automation owner and what it delivers. -->
-- **Environments:** <!-- Actual local/test/staging/production differences. -->
-- **Operations:**
-  <!-- Consequential manual steps, approvals or failure limits. -->
+- **Execution/distribution** — `<host, device, registry, or plugin delivery>`
+- **CI/CD** — `<actual automation owner and what it delivers>`
+- **Environments** — `<differences across local, test, staging, and production>`
+- **Operations** — `<consequential manual steps, approvals, or failure limits>`
 
 ## 6. Security Considerations
 
@@ -67,25 +65,25 @@ security policy rather than duplicating it. State briefly when inapplicable. -->
 
 <!-- Select relevant categories; omit the rest. -->
 
-- **Authentication/authorization:**
-  <!-- Principal, access boundary and owner. -->
-- **Secrets/encryption:** <!-- Actual handling and owning policy. -->
-- **Trust boundaries:**
-  <!-- Untrusted inputs, file access and external calls. -->
+- **Authentication/authorization** — `<principal, access boundary, and owner>`
+- **Secrets/encryption** — `<actual handling and owning policy>`
+- **Trust boundaries** — `<untrusted inputs, file access, and external calls>`
 
 ## 7. Development & Testing Environment
 
 <!-- Material differences between development, test and distributed/deployed
 behavior. Link existing contribution/verification guidance for commands. -->
 
-<!-- Example shape: local tests use <fixture/emulator>, while deployed behavior
-uses <actual service>; <boundary> therefore needs separate verification. Link
-existing contribution/test guidance for commands instead of copying it. -->
+<!-- Replace the example with a verified difference or omit it. -->
+
+Local tests use `<fixture or emulator>`. Verify `<behavior>` separately with
+`<actual service>`.
 
 ## 8. References
 
 <!-- Verified design decisions and evaluated alternatives, with what each
 explains. Technology/API documentation belongs beside its relevant component. -->
 
-- [<!-- Verified decision source -->](<!-- Source location -->):
-  <!-- Explains the choice of <design> over <evaluated alternative>. -->
+<!-- Link the decision title to the verified source. -->
+
+- `<decision title>` explains why we chose `<design>` over `<alternative>`.

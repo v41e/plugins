@@ -1,7 +1,5 @@
 # Delivery
 
-## Purpose
-
 Advance accepted work to its requested native publication/integration target;
 observe CI-owned release/deployment results only when requested.
 
@@ -10,47 +8,15 @@ observe CI-owned release/deployment results only when requested.
 Accepted source/artifact revision, exact target and finish, repository
 procedure, current verification/review evidence and action-specific grants.
 
-## Workflow
-
 Resume at the first unmet phase. An open PR, reviewed PR and integrated target
 are distinct finish lines; stop when the requested one is supported.
+
+## Workflow
 
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Readiness {
-        direction TB
-        state "Read repository procedure" as Readiness_1
-        state "Verify accepted source and target" as Readiness_2
-        state "Resolve missing review or authority" as Readiness_3
-        [*] --> Readiness_1
-        Readiness_1 --> Readiness_2
-        Readiness_2 --> Readiness_3
-        Readiness_3 --> [*]
-    }
-
-    state NativeDelivery {
-        direction TB
-        state "Perform authorized native action" as NativeDelivery_1
-        state "Required checks and PR review" as NativeDelivery_2
-        state "Preserve useful evidence" as NativeDelivery_3
-        [*] --> NativeDelivery_1
-        NativeDelivery_1 --> NativeDelivery_2
-        NativeDelivery_2 --> NativeDelivery_3
-        NativeDelivery_3 --> [*]
-    }
-
-    state Observation {
-        direction TB
-        state "Verify requested target" as Observation_1
-        state "Reconcile linked work state" as Observation_2
-        state "Record the observed result" as Observation_3
-        [*] --> Observation_1
-        Observation_1 --> Observation_2
-        Observation_2 --> Observation_3
-        Observation_3 --> [*]
-    }
-
+    state "Native Delivery" as NativeDelivery
     [*] --> Readiness
     Readiness --> Readiness: evidence or decision changes
     Readiness --> NativeDelivery: ready and action authorized
@@ -59,16 +25,18 @@ stateDiagram-v2
     Observation --> [*]: requested result observed or blocker reported
 ```
 
-- **Readiness:** verify source/target and missing decisions against repository
-  policy. Use selected provider branch-finishing without replacing its
-  checkpoints. Existing accepted readiness evidence needs no repeated method.
-- **Native delivery:** perform only authorized operations through available
-  host/platform tools. Preserve signing, protections, required checks/reviews
-  and active evidence before cleanup. A denial holds that action.
-- **Observation:** verify actual head/base/method, linked closure and target
-  result. Inspect an uncertain write before retrying; pending CI is not failure
-  or permission to create another PR. Return new defects to the affected
-  engineering phase within its scope.
+1. **Readiness**. Verify the accepted source and target, and resolve missing
+   reviews or grants against repository policy. Use selected provider
+   branch-finishing without replacing its checkpoints. Existing accepted
+   readiness evidence needs no repeated method.
+2. **Native Delivery**. Perform only authorized operations through available
+   host/platform tools. Preserve signing, protections, required checks/reviews
+   and active evidence before cleanup. A denial holds that action.
+3. **Observation**. Verify actual head/base/method, linked closure, and target
+   result. Reconcile linked work state and record the observed outcome. Inspect
+   an uncertain write before retrying; pending CI is not failure or permission
+   to create another PR. Return new defects to the affected engineering phase
+   within its scope.
 
 ## Output
 

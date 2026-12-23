@@ -5,8 +5,6 @@ description: Use when the caller explicitly requests dispatching engineering wor
 
 # Orchestrate Projects
 
-## Purpose
-
 Dispatch the caller's engineering assignment through project-owned tasks in
 order.
 
@@ -17,11 +15,9 @@ settings and applicable scope/delivery/production boundaries.
 
 ## Workflow
 
-Resolve exact owners and tasks through the
-[harness adapter](references/harnesses/codex.md).
-
 ```mermaid
 stateDiagram-v2
+    direction TB
     [*] --> Resolve
     Resolve --> Dispatch: project and assignment identified
     Resolve --> Held: identity ambiguous
@@ -34,14 +30,20 @@ stateDiagram-v2
     Held --> [*]: report unresolved and unstarted work
 ```
 
-Continue only an unfinished task for the same project and assignment; otherwise
-create only when authorized. Titles and linked Issues/PRs do not establish that
-match. Partial discovery cannot establish absence.
-
-Dispatch one standalone owner prompt preserving the caller's assignment,
-requested finish, known checkout/revision, pending evidence and authority. Pass
-execution settings through supported tool arguments. Wait for that task alone
-before advancing; do not redispatch on setup delays or timeouts.
+1. **Resolve**. Identify the exact owner and task through the
+   [harness adapter](references/harnesses/codex.md). Continue only an unfinished
+   task for the same project and assignment. Titles and linked Issues/PRs cannot
+   establish a match. Partial discovery cannot establish absence.
+2. **Dispatch**. Continue that match or create a task only when authorized. Send
+   one standalone owner prompt preserving the assignment, requested finish,
+   known checkout/revision, pending evidence, and authority. Pass execution
+   settings through supported tool arguments.
+3. **Observe**. Wait for that task alone. Record its confirmed outcome. Never
+   redispatch on setup delays or timeouts.
+4. **Next**. Check authorization and independence in the caller's order before
+   advancing.
+5. **Held**. On a stop, report blockers, unresolved and unstarted work, and
+   required human actions.
 
 ## Output
 

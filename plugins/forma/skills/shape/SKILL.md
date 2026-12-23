@@ -5,8 +5,6 @@ description: Use when choosing code responsibilities/interfaces, assessing maint
 
 # Shape Code
 
-## Purpose
-
 Choose useful code structure within the caller's engineering workflow.
 
 ## Input
@@ -24,7 +22,7 @@ and any accepted design, plan or verification evidence.
 Infer the requested outcome and finish. Reuse an accepted treatment instead of
 selecting it again.
 
-### Catalogue
+### Catalog
 
 Read only entries relevant to the actual structural problem. A smell is a lead,
 not a diagnosis or a request to apply every treatment. Prefer existing code and
@@ -45,7 +43,7 @@ language features when a new abstraction adds no concrete value.
 - Trace actual callers/consumers before recommending a shared abstraction.
 - Explain the concrete change each option makes easier, plus its cost.
 - Keep project/platform conventions and authoritative implementation contracts;
-  the catalogue supplies structural options, not replacement style guides.
+  the catalog supplies structural options, not replacement style guides.
 
 ## Output
 

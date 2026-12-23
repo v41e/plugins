@@ -12,10 +12,12 @@ Find the smallest relevant contract, coordination or delivery evidence.
 
 ## Composition
 
-Follow explicitly named Issues/PRs regardless of state. Otherwise use the
-repository-root Work Tracking declaration when present; absent tracking context
-is not evidence that no work exists. Search repository-scoped open work when
-useful. In a cross-repository Project, filter to the exact repository first.
+Follow explicitly named Issues/PRs regardless of state. Otherwise consult Work
+Tracking in the root README or the existing repository declaration. In a table,
+match `Type` and `Use for` to the request and follow the relevant `Resource`
+link. Missing tracking context is not evidence that no work exists. Search
+repository-scoped open work when useful. In a cross-repository Project, filter
+to the exact repository first.
 
 Resolve status meanings from metadata/policy. Exclude completed work only when
 that meaning is unambiguous; unknown state remains visible. Read completed or

@@ -1,31 +1,40 @@
 # Documentation
 
-<!-- Adapt verified local content; preserve useful established sections. Remove
-unsupported or redundant headings, unused examples and authoring notes. -->
+Use these guides to identify an import error and correct the affected file.
 
-## Overview
-
-<!-- Scope, audience and distinction from package-local documentation. -->
+<!-- Describe the audience, scope, and distinction from package-local docs.
+Adapt the examples to actual owners. Preserve useful local sections and remove
+unsupported headings, unused examples, and authoring notes. -->
 
 ## Layout
 
 <!-- Illustrative boundaries only: use actual relevant paths; omit missing or
 routine entries. Preserve established names.
-If a child README/AGENTS or equivalent entrypoint describes its own layout,
-show that directory and its purpose only; leave descendants to the child layout. -->
+Use one local Layout in place of Structure. Avoid a duplicate inventory.
+Show each child with its own layout by name and purpose only. -->
 
 ```text
-└── <topic>.md ## Subject and intended reader
+├── errors.md ## Fixes by error code
+└── format.md ## Column names and types
 ```
 
-## Quickstart
+## Getting Started
 
-<!-- Optional: shortest useful orientation; omit when Layout is sufficient. -->
+<!-- Walk the reader through one real task in a short numbered list. Link the
+relevant sources at each step. Replace the file names with links to real topics.
+For a runnable example, include the verified command and expected output.
+Link generated references to their source. -->
 
-<!-- Example orientation, only when these owners exist:
-Start with [<concept>](<topic>.md) to understand <decision/context>, then use
-[<guide>](<guide>.md) for <task>. Generated references come from <source owner>.
-Use a short real command/example instead when documentation itself is runnable. -->
+1. Look up the error message in `errors.md`.
+2. Compare the rejected row with the example in `format.md`.
+3. Correct the row and check that it matches the documented format.
 
-Start with [<!-- Topic -->](<!-- Verified local path -->) to
-<!-- understand a concept or complete a first task -->.
+## Work Tracking
+
+<!-- Omit this section unless the docs have a distinct tracking owner.
+Replace the example and link the resource name when a verified URL is available.
+Link inherited tracking only when it resolves in this distribution. -->
+
+| Type | Resource | Use for |
+| ---- | -------- | ------- |
+| Project board | Editorial calendar | Upcoming guides and reviews |

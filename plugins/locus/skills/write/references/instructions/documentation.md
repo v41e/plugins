@@ -1,50 +1,66 @@
 # Documentation Instructions
 
+Use this guide for project documentation, including package guides and copies on
+a shared drive. Edit an individual topic without creating new entrypoints.
+
 ## Templates
 
-| Entrypoint | Template |
-| ---------- | -------- |
-| docs/README.md | [README](../../assets/templates/documentation/README.md) |
-| docs/AGENTS.md | [AGENTS](../../assets/templates/documentation/AGENTS.md) |
+| Scope | README | AGENTS |
+| ----- | ------ | ------ |
+| Project or package docs | [README](../../assets/templates/documentation/README.md) | [AGENTS](../../assets/templates/documentation/AGENTS.md) |
 
 ## Rules
 
-- **Overview:** scope, audience and distinction from package-local owners.
-- **Layout:** second section in new/structurally refreshed README/AGENTS. Use a
-  descriptive tree following the [layout convention](../diagrams.md#rules). Name
-  the actual topic owners, expanding grouping folders when needed; stop before
-  topic internals. Omit routine entrypoint/maintenance files rather than hiding
-  topics behind `docs/`.
-- **Links:** keep useful source/owner links beside the claim or instruction they
-  support, with labels matching the destination. Exact Layout paths suffice
-  without links for every entry. No mechanical links or duplicated tree below
-  Layout; never invent instructions to accommodate a link.
-- **README:** explain the documentation scope and route to topics. Add a
-  Quickstart only for a shortest useful first-use or orientation path; omit it
-  when Layout already supplies enough orientation.
-- **AGENTS:** additive maintenance boundaries, sources/generators and relevant
-  commands. Inherit shared Tech Stack, commands, style and review rules; omit
-  sections without real local additions. Do not restate shared commands unless
-  repetition materially helps correct local use.
-- **Section choice:** use the template for command formats and maintenance
-  content. Commands owns supported docs build/serve/generation; executable tests
-  may use Testing; Checks owns actual static validators and supported fix modes.
-  Omit unsupported or fully inherited sections. Examples do not authorize new
-  tooling, targets or requirements.
-- **Maintenance:** verify changed claims against code, tests, configuration and
-  approved decisions; check affected links, examples, commands and output. Edit
-  generators at their source and inspect output. Keep source pointers beside
-  their owning instruction. These maintenance duties do not replace executable
-  Checks. Optional Code Review adds only substantive local review priorities.
-- **Topics:** durable concepts, flows, contracts, guides and rationale.
-  Code/tests own behavior and expectations; no prescribed topic template.
-- **Placement:** use the nearest declared owner and link rather than copy. Keep
-  docs flat until subjects need folders. Distributed packages may own local
-  docs; root architecture follows [repository rules](repository.md).
-- **Evidence:** distinguish implemented, accepted, proposed and verified-live
-  state. Check version-sensitive claims against owning/current official sources.
-- **Temporary work:** use its work-record owner and
-  [Artifact](../workflows/artifact.md) for copies/sync. Reconcile durable
-  outcomes into topics instead of retaining a parallel specification hierarchy.
-- **Changes:** preserve useful headings in focused edits. Check affected facts,
-  links, examples, commands and output; omit empty or redundant sections.
+Apply the shared
+[README and AGENTS responsibilities](../ownership.md#entrypoints) and
+[Layout convention](../diagrams.md#rules).
+
+### README
+
+- **Introduction.** Name the audience, the questions these docs answer, and what
+  readers should look up in package-specific guides.
+- **Layout.** Show the actual topic owners under `docs/`. Expand grouping
+  folders just enough to expose those topics. Omit routine maintenance files and
+  topic internals.
+- **Getting Started.** Use a short numbered list even for a single topic. Link
+  the guide that answers a first question, show how to apply it, and explain how
+  to check the result. Include the verified command for a runnable example.
+- **Work Tracking.** Use the shared table format only for a distinct
+  documentation tracker.
+
+### AGENTS
+
+- **Scope.** Link to README and Layout when available. Link inherited Work
+  Tracking only when useful and reachable in the distributed docs. Inherit
+  shared tools, commands, style, and review policy. Repeat a command only to
+  clarify its local use.
+- **Commands.** Give the working directory, setup, and effects for supported
+  builds, previews, and generation. Identify the editable source and output.
+- **Testing.** Give the command and expected result for any local documentation
+  tests, such as runnable examples.
+- **Checks.** List supported static validators, setup, and working directory.
+  Separate read-only commands from fix commands and describe what each fix
+  changes.
+- **Code Style.** Link existing standards for docs and examples only where they
+  differ from inherited guidance.
+- **Code Review.** Link the relevant contracts. Include only review priorities
+  beyond inherited rules and automated checks.
+- **Guardrails.** Keep critical maintenance rules here. Link the source beside
+  each instruction. Keep manual verification separate from executable checks.
+
+## Topics and Maintenance
+
+- **Placement.** Keep concepts, flows, contracts, guides, and rationale in the
+  nearest topic. Link to it wherever needed. Keep docs flat until subjects need
+  folders. Distributed packages may own local docs. Use the
+  [repository guide](repository.md#architecture) for root architecture.
+- **Evidence.** Distinguish implemented behavior, accepted decisions, proposals,
+  and live observations. Verify claims against code, tests, configuration, and
+  approved decisions. Check version-sensitive claims against current official
+  sources.
+- **Changes.** Edit generators at their source and inspect the output. Verify
+  affected links, examples, and commands. Preserve useful headings and topic
+  formats.
+- **Temporary work.** Keep decisions and work state in their records. Use
+  [Artifact](../workflows/artifact.md) for copies and synchronization. Reconcile
+  durable conclusions into topics to avoid parallel specifications.

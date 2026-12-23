@@ -1,23 +1,15 @@
 # Documentation Agents
 
-<!-- Adapt verified local content; preserve useful established sections. Remove
-unsupported or redundant headings, unused examples and authoring notes. -->
+Use the [README](README.md) for documentation context,
+[Layout](README.md#layout) for ownership, and
+[Work Tracking](README.md#work-tracking) for coordination.
 
-## Overview
-
-<!-- Explain the documentation subjects, audience and local maintenance scope.
-Inherit root policy; do not replace this scope with a topic inventory. -->
-
-## Layout
-
-<!-- Illustrative boundaries only: use actual relevant paths; omit missing or
-routine entries. Preserve established names.
-If a child README/AGENTS or equivalent entrypoint describes its own layout,
-show that directory and its purpose only; leave descendants to the child layout. -->
-
-```text
-└── <topic>.md ## Owned explanation and source context
-```
+<!-- Without local Work Tracking, omit the coordination clause or link to
+inherited tracking only if it resolves in the distributed docs.
+Inherit shared policy and add local maintenance rules. Keep critical instructions
+here. Adapt links to real targets. Without a README, state the scope directly.
+Keep verified local guidance and useful sections. Remove unsupported headings,
+redundant guidance, unused examples, placeholders, and authoring notes. -->
 
 ## Commands
 
@@ -31,10 +23,9 @@ local additions. Executable tests may use Testing when relevant. Invent no targe
 - Generate: `<verified command>` — updates <reference> from <editable source>.
 Keep only supported actions and meaningful local additions. -->
 
-- Build/preview: `<!-- supported local command -->`
-- Generate: `<!-- supported generation command; omit if absent -->`
-- **Scope/effects:**
-  <!-- Working directory, editable source and written output. -->
+- **Build or preview** — `<local command>`
+- **Generate** — `<generation command>`
+- **Scope and effects** — `<working directory, editable source, and output>`
 
 ## Checks
 
@@ -50,15 +41,17 @@ Use the actual local validator/paths; omit if these commands are unsupported or
 already inherited without a useful difference. Link-check commands belong here
 only when a real executable checker exists. -->
 
-- Check: `<!-- supported local validator command -->`
-- Fix: `<!-- supported fix command; omit if absent -->`
-- **Scope/effects:** <!-- Working directory and material effects. -->
+- **Check** — `<read-only check command>`
+- **Fix** — `<supported fix command>`
+- **Scope and effects** — `<working directory, setup, coverage, and writes>`
 
 ## Code Style
 
 <!-- Optional: only verified documentation/example differences from inherited
 style. Preserve formatter/linter and public-docstring ownership; link the scoped
 owner rather than repeating shared guidance. -->
+
+- **`<language or format>`** — `<style guide and local exceptions>`
 
 ## Code Review
 
@@ -69,6 +62,8 @@ contracts without copying them or inventing new requirements; omit without local
 <!-- Example only when a local compatibility contract requires it:
 - For runnable examples, check that inputs and described output still match the
   supported API version; link the owning example/contract rather than copy it. -->
+
+- **`<local change or risk>`** — `<what to verify and the owning contract>`
 
 ## Guardrails
 

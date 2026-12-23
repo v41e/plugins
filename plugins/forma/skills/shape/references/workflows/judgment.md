@@ -1,7 +1,5 @@
 # Structural Judgment
 
-## Purpose
-
 Propose code structure or assess its maintainability from concrete requirements
 and consumers.
 
@@ -15,39 +13,19 @@ change pressures, conventions and accepted context.
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Inspect {
-        direction TB
-        state "Requirement, code and real consumers" as Inspect_1
-        state "Responsibilities, contracts and change evidence" as Inspect_2
-        [*] --> Inspect_1
-        Inspect_1 --> Inspect_2
-        Inspect_2 --> [*]
-    }
-
-    state Compare {
-        direction TB
-        state "Concrete friction and relevant options" as Compare_1
-        state "Benefit, cost and no-change alternative" as Compare_2
-        [*] --> Compare_1
-        Compare_1 --> Compare_2
-        Compare_2 --> [*]
-    }
-
-    state Report {
-        direction TB
-        state "Design proposal or prioritized assessment" as Report_1
-        state "Evidence, tradeoffs and unresolved decisions" as Report_2
-        [*] --> Report_1
-        Report_1 --> Report_2
-        Report_2 --> [*]
-    }
-
     [*] --> Inspect
     Inspect --> Compare
     Compare --> Inspect: material evidence gap can be resolved
     Compare --> Report: supported judgment or explicit limits
     Report --> [*]
 ```
+
+1. **Inspect**. Trace the requirement or code through real consumers. Identify
+   responsibilities, contracts, and evidence of change pressure.
+2. **Compare**. Identify concrete friction and relevant options. Weigh their
+   benefits and costs against keeping the current structure.
+3. **Report**. Propose a design or prioritize assessment findings. Cite the
+   evidence, tradeoffs, limits, and decisions left to the caller.
 
 ## Output
 
