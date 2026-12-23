@@ -5,8 +5,6 @@ description: Use when an idea should be captured or explored without starting de
 
 # Ideate
 
-## Purpose
-
 Capture or explore a possibility, then park it independently of delivery.
 
 ## Input
@@ -18,17 +16,25 @@ recording authority.
 
 ```mermaid
 stateDiagram-v2
+    direction TB
     [*] --> Capture
     Capture --> Explore: exploration requested
-    Explore --> Capture: refined idea and uncertainty
+    Explore --> Capture: idea and open questions
     Capture --> Preserve: requested idea outcome ready
     Preserve --> Parked: recorded or retained pending publication
     Parked --> [*]
 ```
 
-Use [EGM](references/integrations/egm.md) for selected exploration and
-[Locus](references/integrations/locus.md) for discovery or preservation. Both
-are optional integrations; use available equivalents when absent.
+1. **Capture**. Record the possibility, its owner, and open questions. Use
+   [Locus](references/integrations/locus.md) or an available equivalent if the
+   owner needs discovery.
+2. **Explore**. When requested, use [EGM](references/integrations/egm.md) or an
+   available equivalent to refine the proposal and identify what remains
+   uncertain.
+3. **Preserve**. Use Locus or an equivalent within the recording grant. Retain
+   the idea locally if publication is pending.
+4. **Parked**. Report the location, unresolved questions, and publication
+   status. Stop before delivery.
 
 ## Output
 

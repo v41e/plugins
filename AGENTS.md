@@ -1,21 +1,7 @@
 # Agents
 
-## Overview
-
-This public marketplace distributes [Locus](plugins/locus/AGENTS.md),
-[Iter](plugins/iter/AGENTS.md) and [Forma](plugins/forma/AGENTS.md). Root owns
-shared packaging and contribution guidance; each package owns its skills.
-
-## Layout
-
-```text
-├── plugins/
-│   ├── locus/ ## Find, place and preserve information
-│   ├── iter/ ## Engineering loops, briefs and dispatch
-│   └── forma/ ## Code design, assessment and refactoring
-├── .agents/plugins/marketplace.json ## Installation catalogue
-└── ARCHITECTURE.md ## Distribution and integration boundaries
-```
+Use the [README](README.md) for project context, [Layout](README.md#layout) for
+ownership, and [Work Tracking](README.md#work-tracking) for coordination.
 
 ## Tech Stack
 
@@ -41,37 +27,48 @@ rerun the check.
 - **Standards:** follow the [style guide](CONTRIBUTING.md#style-guide),
   [code standards](CONTRIBUTING.md#code-standards) and
   [review guidance](CONTRIBUTING.md#review).
-- **Skills:** use `Purpose`, `Input`, `Workflow`, `Output`, `Rules`, in that
-  order. Keep a single workflow in `SKILL.md`; defer only substantial alternate
-  workflows or conditional detail. Using inventories use `Purpose`, `Skills`,
-  `Requirements`.
-- **Diagrams:** top-down state diagrams expose phases and phase-level rework.
-  Use composites for multi-activity phases; keep simple loops flat.
+- **Introductions:** put introductory text directly under the title. Omit
+  generic Overview, Purpose, and Summary headings. Preserve domain headings and
+  check links to affected anchors.
+- **Skills:** use Input, Workflow, Output, and Rules in order for operational
+  skills and detailed workflows. Keep a single procedure in `SKILL.md`. Link
+  substantial alternatives or conditional details from their selector. Keep
+  shared contracts with the routing table. Give each `using` index a short
+  introduction, one choice table, and a concise Requirements section.
+  Distinguish prerequisites from optional integrations. Catalogs and adapters
+  retain their own structures.
+- **Workflows:** open Workflow with a flat, top-down Mermaid `stateDiagram-v2`
+  showing phases, decisions, retries, and exits. Follow it with numbered steps
+  using the same phase names. Explain actions, evidence, and results without
+  narrating the arrows.
 - **Adapters:** map capabilities and semantics rather than copy provider
   methods. Use `Capabilities` and `Composition`; conditional tables use `When`,
   `Capability`, `Result`. Live tool schemas own host arguments.
-- **Entrypoints:** repository/package/docs README and AGENTS use `Overview` then
-  `Layout`: descriptive `text` trees with `path/ ## description`, one space
-  before and after `##`, and no description-column padding. Expand grouping
-  folders until named packages, components or skills are visible; stop before
-  their internals. When a child README/AGENTS or equivalent entrypoint describes
-  its own layout, list that directory and its purpose; leave its descendants to
-  the child layout. Add links selectively where they help in context, with
-  accurate labels.
-- **Selection:** layouts expose functional owners and non-obvious entrypoints,
-  not a file inventory. Omit routine CI, community files and packaging plumbing
-  unless they are the subject; do not repeat the tree as another index.
+- **README** owns context, usage, navigation, and the sole local Layout. Start
+  with the title and a short introduction, then Layout and Getting Started. Keep
+  relevant domain sections after that common opening.
+- **Layout** replaces Structure. Use a descriptive `text` tree with one space on
+  each side of `##` in `path/ ## description`. Expand grouping folders to named
+  owners. Show and link skill folders as `skills/<name>/`. Stop at a child with
+  its own layout. Omit routine plumbing unless relevant. Link owners in context
+  and avoid a second inventory.
+- **Getting Started** is a short numbered list in every README. Walk readers
+  through one useful task, link to the resources they need, and show how to
+  recognize the result. Keep commands and examples inside their steps.
+- **Work Tracking** uses a table with `Type`, `Resource`, and `Use for` columns
+  in README, even for one resource. Link verified destinations by name. Omit the
+  section without a stable coordination owner. Keep status in work records.
+- **AGENTS** keeps critical instructions, local constraints, commands, checks,
+  and guardrails usable on their own. Point to relevant README sections only
+  when available in the distributed package. Read selectively. Keep standalone
+  instructions self-contained. End AGENTS templates with Guardrails.
 
 ## Code Review
 
-For metadata changes, verify catalogue paths, matching manifest identities,
-skill discovery and the shared release version. Read changed skills with their
-selected references; check links and affected decisions.
-
-## Work Tracking
-
-- **Project:**
-  [V41e Agents & Plugins](https://github.com/users/v41e/projects/2)
+Root owns shared packaging and contribution guidance. Each package owns its
+skills. For metadata changes, verify catalog paths, matching manifest
+identities, skill discovery and the shared release version. Read changed skills
+with their selected references; check links and affected decisions.
 
 ## Guardrails
 

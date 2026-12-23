@@ -58,7 +58,7 @@ delivery workflows. Brief shares one evidence workflow across status,
 focus-planning and retrospective questions. Repository CI owns automated
 releases. Forma supplies optional structural guidance: Design and Assess share a
 judgment workflow; Refactor preserves behavior through change/proof. Shape owns
-the catalogue; Using introduces the plugin. Selected providers and the owning
+the catalog; Using introduces the plugin. Selected providers and the owning
 repository retain their methods, checkpoints and delivery policy. All three
 packages remain independently installable through available native or equivalent
 capabilities when an optional integration is absent.

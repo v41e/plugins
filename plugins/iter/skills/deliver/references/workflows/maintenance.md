@@ -1,84 +1,57 @@
 # Maintenance
 
-## Purpose
-
-Repair evidenced engineering problems in one owner within an authorized pass.
+Repair verified engineering problems in one owner's checkout within an
+authorized pass.
 
 ## Input
 
-Owner/checkout, eligible repair scope, budget or stop, current evidence and
-applicable authority. Other active assignments remain preserved.
+Identify the owner, checkout, eligible repairs, budget or stopping condition,
+current evidence, and granted actions.
 
 ## Workflow
 
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Triage {
-        direction TB
-        state "Inspect authorized scope" as Triage_1
-        state "Verify eligible problems" as Triage_2
-        state "Choose a correction within bounds" as Triage_3
-        [*] --> Triage_1
-        Triage_1 --> Triage_2
-        Triage_2 --> Triage_3
-        Triage_3 --> [*]
-    }
-
-    state Repair {
-        direction TB
-        state "Diagnose and correct" as Repair_1
-        state "Verify and independently review" as Repair_2
-        state "Preserve correction evidence" as Repair_3
-        [*] --> Repair_1
-        Repair_1 --> Repair_2
-        Repair_2 --> Repair_3
-        Repair_3 --> [*]
-    }
-
-    state Reassess {
-        direction TB
-        state "Reconcile affected sources" as Reassess_1
-        state "Check coverage and remaining work" as Reassess_2
-        state "Report outcome and limits" as Reassess_3
-        [*] --> Reassess_1
-        Reassess_1 --> Reassess_2
-        Reassess_2 --> Reassess_3
-        Reassess_3 --> [*]
-    }
-
     [*] --> Triage
-    Triage --> [*]: verified no-op, insufficient evidence or limit
-    Triage --> Repair: eligible correction within authority
+    Triage --> [*]: verified no-op, insufficient evidence, or limit
+    Triage --> Repair: eligible fix
     Repair --> Repair: correction requested
-    Repair --> Triage: held item with independent work remaining
-    Repair --> Reassess: correction supported or held
-    Reassess --> Triage: another eligible correction fits
-    Reassess --> [*]: requested stop or bounds reached
+    Repair --> Triage: held, other fix
+    Repair --> Reassess: supported or held
+    Reassess --> Triage: another eligible fix fits
+    Reassess --> [*]: stop or limit reached
 ```
 
-- **Triage:** compare eligible corrections by impact, urgency, dependency and
-  confidence. Establish defect/acceptance evidence before changes; missing or
-  inaccessible coverage is Unknown/Partial, not a verified no-op.
-- **Repair:** follow selected diagnosis/execution/review methods. Keep each
-  correction independently reviewable and refresh affected judgment; hold
-  dependent work while other eligible independent work can continue.
-- **Reassess:** reconcile affected code, tests, docs and configuration together;
-  record coverage, results and remaining budget before choosing another item.
-- **Records:** retain checks/review evidence before cleanup and request
-  authorized snapshots of material accepted decisions/outcomes. Direct
-  documentation reconciliation belongs to the placement capability; a bounded
-  documentation change can use [Task](task.md).
+1. **Triage**. Inspect the authorized scope. Rank eligible repairs by impact,
+   urgency, dependencies, and confidence. Establish defect and acceptance
+   evidence before editing. Report missing or inaccessible coverage as Unknown
+   or Partial. Only verified coverage supports a no-op. Start a fix only when it
+   fits the remaining budget and the granted scope.
+2. **Repair**. Use the selected diagnosis, execution, and review methods to
+   correct the problem. Keep each fix independently reviewable. Verify it,
+   obtain independent review, and refresh affected judgments after corrections.
+   Hold dependent work. If a repair stalls, consider only independent work still
+   in scope. Preserve checks and review evidence before cleanup, even for held
+   items.
+3. **Reassess**. Reconcile affected code, tests, documentation, and
+   configuration together. Record results, coverage, outstanding work, and
+   remaining budget before choosing another repair or reporting the stop.
 
 ## Output
 
-Verified corrections and review evidence, coverage, held items and the stopping
-reason. Distinguish no eligible work from an unexamined scope.
+Report verified corrections, checks, review evidence, coverage limits, held
+items, and the stopping reason. Distinguish an examined scope with no eligible
+work from an unexamined scope.
 
 ## Rules
 
-- No new opportunity expands scope. Keep the selected checkout and other work.
-- A newer CI success supersedes a failure only for the same stable workflow,
-  branch and commit.
-- This pass never merges, releases, deploys, dispatches projects, schedules or
-  changes live automations. Further delivery requires its own requested scope.
+- Preserve the selected checkout, unrelated work, and active assignments. Newly
+  discovered opportunities cannot expand the pass.
+- A later CI success supersedes a failure only for the same stable workflow,
+  branch, and commit.
+- Request authorized snapshots of material accepted decisions and outcomes. Use
+  the placement capability for direct documentation reconciliation. A bounded
+  documentation change can use [Task](task.md).
+- Never merge, release, deploy, dispatch projects, schedule work, or change live
+  automations during this pass. Further delivery requires its own request.

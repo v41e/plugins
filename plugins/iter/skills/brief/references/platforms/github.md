@@ -12,7 +12,7 @@ Use native read-only tools and live schemas to collect scoped work evidence.
 | A conclusion needs contract, approval or verification detail | Selected Issue/PR comments, reviews and workflow-run details | Evidence for ownership, decisions, actual revision and limits; missing comment coverage leaves approval unknown |
 | Issue closures or integrations matter historically | Closed-Issue and merged-PR discovery; selected timeline/detail reads | Exact closure/merge events inside the window; reopened Issues need timeline coverage when event fidelity matters |
 | Historical CI or reruns matter | Run discovery and attempts for stable workflow ID, branch and commit | Comparable outcomes; created-time searches alone miss reruns |
-| Published releases matter | Release-list read | Non-drafts with `published_at` in the window; prereleases labelled, deployment not inferred |
+| Published releases matter | Release-list read | Non-drafts with `published_at` in the window; prereleases labeled, deployment not inferred |
 | Planning uses a Project | Live Project/item discovery | Current identity and exact repository items; drafts need explicit repository mapping, status is not commitment |
 
 ## Composition

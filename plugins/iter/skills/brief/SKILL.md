@@ -5,8 +5,6 @@ description: Use when preparing a read-only status brief, focus plan, or retrosp
 
 # Brief Current Work
 
-## Purpose
-
 Turn evidence into judgments about outcomes, priorities and decisions.
 
 ## Input
@@ -25,33 +23,6 @@ caller/runtime IANA timezone:
 ```mermaid
 stateDiagram-v2
     direction TB
-    state Evidence {
-        direction TB
-        state "Selected question, window and baseline" as Evidence_1
-        state "Compact evidence and relevant source details" as Evidence_2
-        [*] --> Evidence_1
-        Evidence_1 --> Evidence_2
-        Evidence_2 --> [*]
-    }
-
-    state Assessment {
-        direction TB
-        state "Apply the selected analysis contract" as Assessment_1
-        state "Consequences, alternatives and uncertainty" as Assessment_2
-        [*] --> Assessment_1
-        Assessment_1 --> Assessment_2
-        Assessment_2 --> [*]
-    }
-
-    state Synthesis {
-        direction TB
-        state "Judgment and next decision" as Synthesis_1
-        state "Evidence links and coverage limits" as Synthesis_2
-        [*] --> Synthesis_1
-        Synthesis_1 --> Synthesis_2
-        Synthesis_2 --> [*]
-    }
-
     [*] --> Evidence
     Evidence --> Assessment
     Assessment --> Evidence: material gap can be resolved
@@ -59,12 +30,18 @@ stateDiagram-v2
     Synthesis --> [*]
 ```
 
-Screen compact evidence before deep reads. Load relevant
-[Codex](references/harnesses/codex.md),
-[GitHub](references/platforms/github.md), [EGM](references/integrations/egm.md)
-or [Superpowers](references/integrations/superpowers.md) evidence mappings.
-Resolve calendar windows in the supplied timezone; historical queries use UTC
-`start <= event < end`.
+1. **Evidence**. Select the question, window, and baseline. Resolve calendar
+   windows in the supplied timezone. Use UTC `start <= event < end` for
+   historical queries. Screen compact evidence before deep reads. Load relevant
+   [Codex](references/harnesses/codex.md),
+   [GitHub](references/platforms/github.md),
+   [EGM](references/integrations/egm.md), or
+   [Superpowers](references/integrations/superpowers.md) evidence mappings.
+2. **Assessment**. Apply the selected analysis rules to the source details.
+   Compare consequences and alternatives, and identify uncertainty that could
+   change the judgment.
+3. **Synthesis**. Connect the judgment and next decision to evidence links and
+   coverage limits.
 
 ## Output
 

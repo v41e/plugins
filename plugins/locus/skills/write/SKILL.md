@@ -5,8 +5,6 @@ description: Use when information needs placement, reconciliation, publication o
 
 # Write
 
-## Purpose
-
 Place information by scope, authority and useful lifetime.
 
 ## Input
@@ -18,8 +16,11 @@ authority and local instructions. Use `locus:find` when the owner is unclear.
 
 | Workflow | Use for |
 | -------- | ------- |
-| [Content](references/workflows/content.md) | Edit or relocate instructions, durable explanations, notes/pages |
-| [Artifact](references/workflows/artifact.md) | Preserve supplied work artifacts: native sync, retention or copy retirement |
+| [Content](references/workflows/content.md) | Edit or relocate instructions, durable explanations, notes, or pages. |
+| [Artifact](references/workflows/artifact.md) | Preserve supplied work artifacts through native sync, retention, or copy retirement. |
+
+Content covers ownership, diagrams, and templates for repositories, project
+docs, and knowledge bases.
 
 Read Artifact before any work-artifact copy, materialization, publication/sync,
 pre-cleanup retention or retirement, including focused/local-only work. Merely
@@ -36,4 +37,5 @@ copies and unresolved decisions.
   with its provider. Caller/Iter owns engineering approval and completion.
 - Advice/dry runs do not write; local-only stays local. Blocked writes retain
   useful content without blocking independent authorized work.
-- Direct supplied field edits can use native tools without a writing workflow.
+- Use Content to edit note text. Authorized field-only changes with supplied
+  values can go directly to the native tool.

@@ -1,29 +1,15 @@
-# <!-- Package Or Plugin Name --> Agents
+# Package Agents
 
-<!-- Adapt verified local content; preserve useful established sections. Remove
-unsupported or redundant headings, unused examples and authoring notes. -->
+Use the [README](README.md) for package context, [Layout](README.md#layout) for
+ownership, and [Work Tracking](README.md#work-tracking) for coordination.
 
-## Overview
-
-<!-- Explain the package purpose, owned responsibility and working scope in 1-3
-sentences. A Using link or skill inventory does not explain that purpose.
-Inherit root policy; the sections below add only meaningful local differences. -->
-
-## Layout
-
-<!-- Show named capabilities beneath actual containers, then stop. For plugins,
-list skills/<name>/SKILL.md entries without their references/assets. Adapt these
-illustrative paths. Keep useful links beside relevant usage or instructions;
-exact paths in Layout suffice without linking every capability.
-If a child README/AGENTS or equivalent entrypoint describes its own layout,
-show that directory and its purpose only; leave descendants to the child layout. -->
-
-```text
-├── <source>/
-│   ├── <capability-a>/ ## Named functional owner
-│   └── <capability-b>/ ## Distinct functional owner
-└── <docs>/ ## Local domain explanations when relevant
-```
+<!-- Use the package or plugin name in the title.
+Without local Work Tracking, omit the coordination clause or link to
+inherited tracking only if it resolves in the distributed package.
+Inherit shared policy and add local differences. Keep critical instructions here.
+Adapt links to real targets. Without a README, state the scope directly. Keep
+verified local guidance and useful sections. Remove unsupported headings,
+redundant guidance, unused examples, placeholders, and authoring notes. -->
 
 ## Tech Stack
 
@@ -39,8 +25,8 @@ Markdown or agent docs, with applicable official HTML as a fallback. -->
 - **Generation:** <source path> produces <output path>; edit the source.
 Retain actual version/mode constraints only when they affect edits. -->
 
-- **Runtime/framework:** <!-- Verified role and consequential constraints. -->
-- **Generation:** <!-- Editable source, generated output and tooling owner. -->
+- **Runtime or framework** — `<role and constraints that affect edits>`
+- **Generation** — `<editable source, generated output, and tooling owner>`
 
 ## Setup & Build
 
@@ -59,13 +45,12 @@ Omit unsupported actions; do not adopt pnpm or infer these targets from examples
 
 <!-- Fill only supported actions; for packages, omit fully inherited commands. -->
 
-Run from <!-- working directory; prerequisites when needed -->.
+Run from `<working directory>` after `<required setup>`.
 
-- Install: `<!-- verified install command -->`
-- Build: `<!-- primary command -->`
-- Run: `<!-- local run command -->`
-- **Effects:**
-  <!-- Material generated files, running services or other writes. -->
+- **Install** — `<install command>`
+- **Build** — `<build command>`
+- **Run** — `<local run command>`
+- **Effects** — `<generated files, running services, or other writes>`
 
 ## Testing
 
@@ -81,8 +66,8 @@ Inherit shared tests; add only useful package-specific commands or coverage. -->
 Replace with supported local commands; omit mutations or coverage claims absent
 from the actual test setup. Do not introduce a test runner from this example. -->
 
-- Test: `<!-- verified test command -->`
-- **Scope/setup:** <!-- Working directory, coverage and necessary fixtures. -->
+- **Test** — `<test command>`
+- **Scope and setup** — `<working directory, coverage, and required fixtures>`
 <!-- Optional: add a distinct supported update command and its write effects. -->
 
 ## Checks
@@ -104,9 +89,9 @@ omit this section. These examples do not install or require a validator. -->
 
 <!-- Fill only supported validators; omit this section when fully inherited. -->
 
-- Check: `<!-- verified read-only check command -->`
-- Fix: `<!-- supported fix command; omit if absent -->`
-- **Scope/effects:** <!-- Working directory, coverage, setup and fix writes. -->
+- **Check** — `<read-only check command>`
+- **Fix** — `<supported fix command>`
+- **Scope and effects** — `<working directory, setup, coverage, and writes>`
 
 ## Code Style
 
@@ -120,6 +105,8 @@ do not repeat root guidance or create a generic design chapter. -->
 - Keep immediate error handling with the operation; separate distinct logical
   blocks within formatter constraints. -->
 
+- **`<language or format>`** — `<style guide and local exceptions>`
+
 ## Code Review
 
 <!-- Optional: substantive, verified package review priorities not already
@@ -131,8 +118,7 @@ without copying them or inventing new requirements; omit without local additions
   [compatibility](<local contract path>); call out any migration requirement.
 Do not add this requirement merely because it appears in the template. -->
 
-- **<!-- Local change or risk -->:**
-  <!-- What the reviewer must assess and its verified owning contract. -->
+- **`<local change or risk>`** — `<what to verify and the owning contract>`
 
 ## Guardrails
 
@@ -145,3 +131,5 @@ actions from those needing separate authority; omit generic shared policy. -->
 - **External effects:** <command> writes to <system>; use <verified dry-run>
   during local verification when supported.
 - **Authority:** <protected action> requires <existing approval boundary>. -->
+
+- **`<protected action>`** — `<applicable constraint or approval boundary>`

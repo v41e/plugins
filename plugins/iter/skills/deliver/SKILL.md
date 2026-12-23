@@ -5,8 +5,6 @@ description: Use when feature, task, bug, bounded maintenance or accepted-work d
 
 # Deliver
 
-## Purpose
-
 Resume the engineering loop at its next unmet need; stop at the requested
 outcome.
 
