@@ -54,7 +54,7 @@ result as requested; exact evidence, preserved decisions and remaining work.
 
 ## Rules
 
-- **Records:** a tracked feature's Issue holds the initial problem/proposal and
+- **Records**: a tracked feature's Issue holds the initial problem/proposal and
   acceptance. Material human acceptance triggers an authorized snapshot of the
   specification, plan or review outcome with its revision and decision. Preserve
   complete useful content, not only a local-file link; the placement integration

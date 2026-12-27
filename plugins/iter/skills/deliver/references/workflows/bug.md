@@ -51,7 +51,7 @@ cause or verified fix.
 
 ## Rules
 
-- **Records:** preserve accepted diagnosis/correction scope, source revision and
+- **Records**: preserve accepted diagnosis/correction scope, source revision and
   human decision in the owning record when authorized. Retain reproduction,
   checks and review dispositions before cleanup; record observed PR/target
   evidence through native tools.

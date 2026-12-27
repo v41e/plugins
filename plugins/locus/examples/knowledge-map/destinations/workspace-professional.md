@@ -12,14 +12,14 @@ Professional repositories.
 - **path**: `app/`.
 - **purpose**: product applications and app-specific implementation work.
 - **inventory**:
-  - `main-app/`: main application.
+  - **`main-app/`**: main application.
 
 ### APIs
 
 - **path**: `api/`.
 - **purpose**: backend services, contracts, and operational endpoints.
 - **inventory**:
-  - `main-api/`: primary backend service.
+  - **`main-api/`**: primary backend service.
 
 ### Data
 

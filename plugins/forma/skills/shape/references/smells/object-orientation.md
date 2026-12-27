@@ -11,18 +11,18 @@ calling conventions.
 
 ### Solution
 
-- **Only names differ:**
+- **Only names differ**:
   [Rename Method](../techniques/method-calls.md#rename-method).
-- **Methods live in different places or take different inputs:** Use
+- **Methods live in different places or take different inputs**: Use
   [Move Method](../techniques/moving-features.md#move-method),
   [Add Parameter](../techniques/method-calls.md#add-parameter), or
   [Parameterize Method](../techniques/method-calls.md#parameterize-method) to
   align equivalent behavior.
-- **Only part of the behavior is shared:**
+- **Only part of the behavior is shared**:
   [Extract Superclass](../techniques/generalization.md#extract-superclass) when
   the resulting subtype relationship is valid.
-- **A class becomes redundant:** Update its callers before removing it.
-- **Separate libraries or incompatible semantics prevent unification:** Preserve
+- **A class becomes redundant**: Update its callers before removing it.
+- **Separate libraries or incompatible semantics prevent unification**: Preserve
   the distinction; an [Adapter](../patterns/structural.md#adapter) may serve
   callers.
 
@@ -37,13 +37,13 @@ overriding methods just to reject calls or throw errors.
 
 ### Solution
 
-- **Reuse is the only connection; the child cannot safely act as the parent:**
+- **Reuse is the only connection; the child cannot safely act as the parent**:
   [Replace Inheritance with Delegation](../techniques/generalization.md#replace-inheritance-with-delegation).
-- **Both classes still support a smaller set of common behavior:** Use
+- **Both classes still support a smaller set of common behavior**: Use
   [Extract Superclass](../techniques/generalization.md#extract-superclass) for
   that behavior, with both classes inheriting directly from the new parent.
   Leave methods and fields that only one class needs in that class.
-- **Inherited conveniences merely go unused:** Keep the hierarchy if the child
+- **Inherited conveniences merely go unused**: Keep the hierarchy if the child
   can still safely serve as the parent type.
 
 ## Switch Statements
@@ -57,22 +57,22 @@ must all change when a new case is added.
 
 ### Solution
 
-- **The branches belong with another class's data:** Use
+- **The branches belong with another class's data**: Use
   [Extract Method](../techniques/composing-methods.md#extract-method), then
   [Move Method](../techniques/moving-features.md#move-method).
-- **Type codes select behavior:**
+- **Type codes select behavior**:
   [Replace Type Code with Subclasses](../techniques/organizing-data.md#replace-type-code-with-subclasses)
   for stable types, or
   [Replace Type Code with State/Strategy](../techniques/organizing-data.md#replace-type-code-with-statestrategy)
   for changing roles.
-- **Classes already provide the required alternative implementations:** Use
+- **Classes already provide the required alternative implementations**: Use
   [Replace Conditional with Polymorphism](../techniques/conditionals.md#replace-conditional-with-polymorphism).
-- **A few cases call the same method with different arguments:** Use
+- **A few cases call the same method with different arguments**: Use
   [Replace Parameter with Explicit Methods](../techniques/method-calls.md#replace-parameter-with-explicit-methods).
-- **An absence case has defined default behavior:** Use
+- **An absence case has defined default behavior**: Use
   [Introduce Null Object](../techniques/conditionals.md#introduce-null-object);
   preserve required failures.
-- **Simple actions or choosing which class to create:** Keep clear branches,
+- **Simple actions or choosing which class to create**: Keep clear branches,
   including [Factory Method](../patterns/creational.md#factory-method) and
   [Abstract Factory](../patterns/creational.md#abstract-factory) construction.
 
@@ -87,13 +87,13 @@ rest of the time, making the object's expected state unclear.
 
 ### Solution
 
-- **Fields and their methods form a separate task or case:** Move them together
+- **Fields and their methods form a separate task or case**: Move them together
   with [Extract Class](../techniques/moving-features.md#extract-class).
-- **Fields hold one operation's inputs or working values:** Keep them local when
+- **Fields hold one operation's inputs or working values**: Keep them local when
   possible; if those values prevent splitting the method, use
   [Replace Method with Method Object](../techniques/composing-methods.md#replace-method-with-method-object).
-- **Repeated checks for missing values choose defined default behavior:** Use
+- **Repeated checks for missing values choose defined default behavior**: Use
   [Introduce Null Object](../techniques/conditionals.md#introduce-null-object),
   without hiding invalid or missing required state.
-- **Optional fields describe real stages in the object's life:** Keep those
+- **Optional fields describe real stages in the object's life**: Keep those
   stages explicit.

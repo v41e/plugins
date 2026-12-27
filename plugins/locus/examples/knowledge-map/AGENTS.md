@@ -6,14 +6,15 @@ for destination-owned facts.
 
 ## Destinations
 
-- [`dotfiles`](destinations/dotfiles.md): local configuration and agent tooling.
-- [`workspace-professional`](destinations/workspace-professional.md):
+- **[`dotfiles`](destinations/dotfiles.md)**: local configuration and agent
+  tooling.
+- **[`workspace-professional`](destinations/workspace-professional.md)**:
   professional repositories.
-- [`workspace-personal`](destinations/workspace-personal.md): personal and
+- **[`workspace-personal`](destinations/workspace-personal.md)**: personal and
   experimental repositories.
-- [`obsidian-professional`](destinations/obsidian-professional.md): professional
-  knowledge outside repositories.
-- [`obsidian-personal`](destinations/obsidian-personal.md): private personal
+- **[`obsidian-professional`](destinations/obsidian-professional.md)**:
+  professional knowledge outside repositories.
+- **[`obsidian-personal`](destinations/obsidian-personal.md)**: private personal
   knowledge.
 
 ## Routing
