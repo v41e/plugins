@@ -51,9 +51,9 @@ cause or verified fix.
 
 ## Rules
 
-- **Records**: preserve accepted diagnosis/correction scope, source revision and
-  human decision in the owning record when authorized. Retain reproduction,
-  checks and review dispositions before cleanup; record observed PR/target
+- When authorized, preserve the accepted diagnosis, correction scope, source
+  revision, and human decision in the owning record. Retain reproduction steps,
+  checks, and review dispositions before cleanup. Record observed PR and target
   evidence through native tools.
 - Diagnosis grants no fix authority. New product behavior returns to the owning
   design decision.

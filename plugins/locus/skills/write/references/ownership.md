@@ -44,8 +44,9 @@
   [knowledge bases](instructions/knowledge-base.md), use one relative README
   link for all three. Read only the sections needed for the task. Keep critical
   instructions usable without following links. Add only relevant local sections
-  before Guardrails. Do not copy the tree. For recurring fields and commands,
-  default to `**Key**: value`. Write guardrails as direct rules without labels.
+  before Guardrails. Do not copy the tree. Use `- **Key**: value` for recurring
+  fields and commands. Write standalone rules as direct sentences without
+  labels, including in `Rules` and `Guardrails`.
 - **Standalone instructions** at global scope or boundaries without a README
   state their own scope and constraints. Never invent navigation targets.
 - **README and AGENTS templates** illustrate the requested files. Verify

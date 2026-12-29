@@ -17,36 +17,35 @@ Apply the shared
 
 ### README
 
-- **Introduction**: Name the audience and explain what belongs in this
+- Name the audience in the introduction and explain what belongs in this
   collection or folder.
-- **Layout**: Show the immediate owners. Keep project decisions with the project
+- Show the immediate owners in Layout. Keep project decisions with the project
   and reusable findings with their topic.
-- **Getting Started**: Use a short numbered list for one real task, such as
+- Use a short numbered list in Getting Started for one real task, such as
   checking a guide against an approved decision. Link the relevant sources, show
   how to verify the result, and point to AGENTS for maintenance commands.
-- **Boundaries or Conventions**: Add these after Getting Started only when
-  readers need help deciding where a note belongs.
-- **Work Tracking**: Use the shared table format only for stable coordination
-  resources owned here. Leave repository status and acceptance in work records.
+- Add Boundaries or Conventions after Getting Started only when readers need
+  help deciding where a note belongs.
+- Use the shared Work Tracking table only for stable coordination resources
+  owned here. Leave repository status and acceptance in work records.
 
 ### AGENTS
 
-- **Scope**: Use the template as written for a new standalone collection with a
-  sibling README. Keep one relative README link. Without a README, state the
-  scope directly. Preserve existing local constraints.
-- **Writing Style**: Keep both tables in standalone instructions so they work
-  without Locus. Match the Mermaid table to [Views](../diagrams.md#views).
-  Reserve callouts for compatible viewers. Use bold labels when support is
-  uncertain or unavailable.
-- **Local practices**: Add sections only for established needs. Writing Notes
-  can cover naming, metadata, and sources. Retrieval can describe search, scoped
-  fallbacks, and limits.
-- **Checks**: List supported static validators, setup, and working directory.
+- Use the template as written for a new standalone collection with a sibling
+  README. Keep one relative README link. Without a README, state the scope
+  directly. Preserve existing local constraints.
+- Keep both Writing Style tables in standalone instructions so they work without
+  Locus. Match the Mermaid table to [Views](../diagrams.md#views). Reserve
+  callouts for compatible viewers. Use bold labels when support is uncertain or
+  unavailable.
+- Add sections only for established local needs. Writing Notes can cover naming,
+  metadata, and sources. Retrieval can describe search, scoped fallbacks, and
+  limits.
+- List supported static validators, setup, and working directory in Checks.
   Separate read-only commands from fix commands and describe what each fix
   changes. Keep manual verification with the maintenance rule.
-- **Guardrails**: Put brief local rules here. Subfolders inherit shared rules
-  and commands. Leave the writing tables with the parent unless the folder must
-  stand alone.
+- Keep Guardrails brief and local. Subfolders inherit shared rules and commands.
+  Leave the writing tables with the parent unless the folder must stand alone.
 
 ## Notes and Local Constraints
 
