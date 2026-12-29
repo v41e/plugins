@@ -1,3 +1,5 @@
+#:schema https://raw.githubusercontent.com/rvben/rumdl/refs/heads/main/rumdl.schema.json
+
 [global]
 extend-enable = ["MD060", "MD063", "MD070", "MD080", "MD082", "MD083", "MD084", "MD085", "MD087", "MD089", "MD090", "MD091", "MD093", "MD095"]
 unfixable = ["MD070", "MD084"]
@@ -40,8 +42,21 @@ aligned-delimiter = true
 [MD063]
 ignore-words = ["AGENTS", "README", "Locus", "Iter", "Codex", "GitHub", "Markdown", "Mermaid", "D2"]
 
+[MD076]
+style = "tight"
+allow-loose-continuation = true
+
+[MD077]
+style = "aligned"
+
 [MD082]
 allow-parent-headings = true
+
+[MD084]
+strict = false
+
+[MD093]
+code = false
 
 [per-file-ignores]
 # Repeated Problem/Solution subheadings; reference links target unique entries.

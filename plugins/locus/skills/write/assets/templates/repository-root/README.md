@@ -34,7 +34,6 @@ Include prerequisites, setup, and the working directory. Leave build, test,
 and check inventories in AGENTS. Omit steps that do not apply. -->
 
 1. Open a terminal in `<working directory>` and complete `<required setup>`.
-
 2. Run the command with a representative input.
 
    ```sh
