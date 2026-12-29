@@ -5,16 +5,15 @@ for ownership.
 
 ## Guardrails
 
-- **[Discovery](skills/find/):** map entries are leads; destinations and their
-  nearest instructions own current facts.
-- **[Placement](skills/write/):** preserve caller style and provider-native
-  bodies. Keep engineering approval/progress with the caller or Iter.
-- **Preservation:** load Write's artifact protocol before synchronization or
-  retirement. Verify meaningful preservation and independent retention before
-  provider cleanup; retain active, conflicted and unsynced copies.
-- **Templates:** keep instruction references, matching assets and resulting
-  document ownership consistent.
-- **Ownership:** README owns context, Layout, numbered Getting Started steps,
-  and navigation. AGENTS owns editing instructions. Topic pages own
-  explanations. Use optional maps for discovery. Keep work state in its owning
-  records.
+- Use [Discovery](skills/find/) to locate sources. Verify map entries against
+  the destination and its nearest instructions.
+- Preserve caller style and provider-native bodies in
+  [Placement](skills/write/). The caller or Iter owns engineering approval and
+  progress.
+- Load Write's artifact protocol before synchronization or retirement. Verify
+  meaningful preservation and independent retention before provider cleanup.
+  Retain active, conflicted, and unsynced copies.
+- Keep instruction references, templates, and resulting documents consistent.
+- Keep context, Layout, numbered Getting Started steps, and navigation in
+  README. Put editing instructions in AGENTS and explanations on topic pages.
+- Use optional maps for discovery. Keep work state in its owning records.

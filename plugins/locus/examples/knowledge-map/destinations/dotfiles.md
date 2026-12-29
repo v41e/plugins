@@ -25,7 +25,7 @@ Dotfiles and local config managed by a source-controlled dotfiles repository.
 - **path**: `home/.config/`.
 - **purpose**: main curated config tree for local tools and environment setup.
 - **inventory**:
-  - `git/`: git config, ignore rules, and templates.
-  - `shell/`: shell startup files, prompt config, and completions.
-  - `editor/`: editor settings.
-  - `knowledge-map/`: Locus knowledge-routing profile.
+  - **`git/`**: git config, ignore rules, and templates.
+  - **`shell/`**: shell startup files, prompt config, and completions.
+  - **`editor/`**: editor settings.
+  - **`knowledge-map/`**: Locus knowledge-routing profile.

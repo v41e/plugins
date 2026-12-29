@@ -26,36 +26,36 @@ flowchart TD
 
 <!-- Replace the heading with the numbered name of each actual component. -->
 
-- **Technology** — `<role, constraints, and official source>`
-- **Responsibility** — `<owned behavior or state>`
-- **Interactions** — `<important reads, writes, and calls>`
+- **Technology**: `<role, constraints, and official source>`
+- **Responsibility**: `<owned behavior or state>`
+- **Interactions**: `<important reads, writes, and calls>`
 
 ## 3. Data Stores
 
 <!-- Actual persistence or local state; state explicitly when none exists. -->
 
-- **Technology** — `<actual store and consequential constraints>`
-- **Owner and purpose** — `<component and retained state>`
-- **Contract** — `<schema, retention, migration, or generation rules>`
+- **Technology**: `<actual store and consequential constraints>`
+- **Owner and purpose**: `<component and retained state>`
+- **Contract**: `<schema, retention, migration, or generation rules>`
 
 ## 4. External Integrations / APIs
 
 <!-- Purpose, interaction method and owning contract. Include material trust,
 data-ownership and failure boundaries; keep source links beside each claim. -->
 
-- **`<integration name>`** — `<purpose and interaction method>`
-- **Contract** — `<verified API or owner link and relevant version>`
-- **Boundary** — `<trust, data ownership, timeouts, and failures>`
+- **`<integration name>`**: `<purpose and interaction method>`
+- **Contract**: `<verified API or owner link and relevant version>`
+- **Boundary**: `<trust, data ownership, timeouts, and failures>`
 
 ## 5. Deployment & Infrastructure
 
 <!-- Actual execution/distribution target, CI/CD and environments. Include only
 consequential operational constraints; state when no deployment exists. -->
 
-- **Execution/distribution** — `<host, device, registry, or plugin delivery>`
-- **CI/CD** — `<actual automation owner and what it delivers>`
-- **Environments** — `<differences across local, test, staging, and production>`
-- **Operations** — `<consequential manual steps, approvals, or failure limits>`
+- **Execution/distribution**: `<host, device, registry, or plugin delivery>`
+- **CI/CD**: `<actual automation owner and what it delivers>`
+- **Environments**: `<differences across local, test, staging, and production>`
+- **Operations**: `<consequential manual steps, approvals, or failure limits>`
 
 ## 6. Security Considerations
 
@@ -65,9 +65,9 @@ security policy rather than duplicating it. State briefly when inapplicable. -->
 
 <!-- Select relevant categories; omit the rest. -->
 
-- **Authentication/authorization** — `<principal, access boundary, and owner>`
-- **Secrets/encryption** — `<actual handling and owning policy>`
-- **Trust boundaries** — `<untrusted inputs, file access, and external calls>`
+- **Authentication/authorization**: `<principal, access boundary, and owner>`
+- **Secrets/encryption**: `<actual handling and owning policy>`
+- **Trust boundaries**: `<untrusted inputs, file access, and external calls>`
 
 ## 7. Development & Testing Environment
 

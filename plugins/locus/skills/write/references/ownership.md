@@ -12,12 +12,12 @@
 | Native harness configuration | Settings in their verified supported format |
 | Knowledge bases and connected services | The narrowest declared topic or native field owner |
 
-- **Scope:** cross-project preferences belong in the exposed global instruction
+- **Scope**: cross-project preferences belong in the exposed global instruction
   source; local guidance belongs at its nearest boundary. Edit generators when
   they own output; link shared procedure instead of copying it everywhere.
-- **Lifetime:** reconcile durable conclusions into topics. Keep desired changes
+- **Lifetime**: reconcile durable conclusions into topics. Keep desired changes
   and historical alternatives distinct from implemented behavior.
-- **Artifacts:** use [Artifact](workflows/artifact.md) for identity, native
+- **Artifacts**: use [Artifact](workflows/artifact.md) for identity, native
   content, synchronization and safe retention. Caller/Iter owns progress,
   required review, acceptance and completion; storage does not establish them.
 
@@ -44,7 +44,8 @@
   [knowledge bases](instructions/knowledge-base.md), use one relative README
   link for all three. Read only the sections needed for the task. Keep critical
   instructions usable without following links. Add only relevant local sections
-  before Guardrails. Do not copy the tree.
+  before Guardrails. Do not copy the tree. For recurring fields and commands,
+  default to `**Key**: value`. Write guardrails as direct rules without labels.
 - **Standalone instructions** at global scope or boundaries without a README
   state their own scope and constraints. Never invent navigation targets.
 - **README and AGENTS templates** illustrate the requested files. Verify

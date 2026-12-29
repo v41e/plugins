@@ -56,27 +56,27 @@ decisions:
 
 ## Rules
 
-- **Scope:** evidence sources stay read-only across files, Git, records, chats,
+- **Scope**: evidence sources stay read-only across files, Git, records, chats,
   schedules and live systems. Producing the requested brief grants no dispatch
   or work-state mutation.
-- **Coverage:** missing/inaccessible/truncated evidence is **Unknown** or
+- **Coverage**: missing/inaccessible/truncated evidence is **Unknown** or
   **Partial**. Report missing required unattended inputs rather than guessing.
-- **Time:** current state is not interval progress. Distinguish integrated,
+- **Time**: current state is not interval progress. Distinguish integrated,
   released and deployed; activity/status/silence does not establish acceptance.
-- **Status:** relate changes, quiet work and investigations to goals. Supersede
+- **Status**: relate changes, quiet work and investigations to goals. Supersede
   CI failure only with newer success for the same stable workflow, branch and
   commit; incomplete attempts remain **Partial**.
-- **Plan:** query historical progress only within `lookback`, never future
+- **Plan**: query historical progress only within `lookback`, never future
   events. Compare impact, urgency, dependencies, readiness and uncertainty
   against supplied capacity; label assumptions, invent no budgets or project
   limits. Reconcile earlier recommendations with later human decisions; consider
   stopping low-value work and opportunities beyond the backlog. Recommend focus,
   not implementation steps or approved commitments.
-- **Retrospective:** without approved intent, state **Missing baseline** and
+- **Retrospective**: without approved intent, state **Missing baseline** and
   assess observed results without inventing commitments; linked decisions can
   retain intent after temporary copies are removed. Preserve dated amendments
   rather than rewriting original commitments. Assess execution and whether the
   work was worthwhile, including evidenced rework/review delays; label causal
   hypotheses and require repeated evidence for recurring friction.
-- **Finish:** stop when more evidence would not change the judgment. Daily,
+- **Finish**: stop when more evidence would not change the judgment. Daily,
   weekly and monthly are cadences, not workflows; use only warranted sections.

@@ -18,14 +18,14 @@ working directory, setup and effects. Inherit common commands and omit without
 local additions. Executable tests may use Testing when relevant. Invent no targets. -->
 
 <!-- Example shape, not prescribed tooling:
-- Build: `<verified docs build command>` from <cwd> — writes <site/output>.
-- Serve: `<verified local preview command>` — starts <preview address/service>.
-- Generate: `<verified command>` — updates <reference> from <editable source>.
+- **Build**: `<docs build command>` from <cwd> writes <site/output>.
+- **Serve**: `<local preview command>` starts <preview address/service>.
+- **Generate**: `<command>` updates <reference> from <editable source>.
 Keep only supported actions and meaningful local additions. -->
 
-- **Build or preview** — `<local command>`
-- **Generate** — `<generation command>`
-- **Scope and effects** — `<working directory, editable source, and output>`
+- **Build or preview**: `<local command>`
+- **Generate**: `<generation command>`
+- **Scope and effects**: `<working directory, editable source, and output>`
 
 ## Checks
 
@@ -35,15 +35,15 @@ from explicit supported fix variants and disclose effects. Inherit root commands
 omit without local additions. Manual maintenance duties are not check commands. -->
 
 <!-- Example for documentation using rumdl locally:
-- Check: `rumdl check docs/` from <repository root> — read-only validation.
-- Fix: `rumdl check --fix docs/<changed-file>.md` — rewrites the selected file.
+- **Check**: `rumdl check docs/` from <repository root> checks without fixes.
+- **Fix**: `rumdl check --fix docs/<changed-file>.md` rewrites that file.
 Use the actual local validator/paths; omit if these commands are unsupported or
 already inherited without a useful difference. Link-check commands belong here
 only when a real executable checker exists. -->
 
-- **Check** — `<read-only check command>`
-- **Fix** — `<supported fix command>`
-- **Scope and effects** — `<working directory, setup, coverage, and writes>`
+- **Check**: `<read-only check command>`
+- **Fix**: `<supported fix command>`
+- **Scope and effects**: `<working directory, setup, coverage, and writes>`
 
 ## Code Style
 
@@ -51,7 +51,7 @@ only when a real executable checker exists. -->
 style. Preserve formatter/linter and public-docstring ownership; link the scoped
 owner rather than repeating shared guidance. -->
 
-- **`<language or format>`** — `<style guide and local exceptions>`
+- **`<language or format>`**: `<style guide and local exceptions>`
 
 ## Code Review
 
@@ -63,7 +63,7 @@ contracts without copying them or inventing new requirements; omit without local
 - For runnable examples, check that inputs and described output still match the
   supported API version; link the owning example/contract rather than copy it. -->
 
-- **`<local change or risk>`** — `<what to verify and the owning contract>`
+- **`<local change or risk>`**: `<what to verify and the owning contract>`
 
 ## Guardrails
 

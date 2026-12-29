@@ -48,7 +48,7 @@ publication/delivery state when requested.
 
 ## Rules
 
-- **Records:** preserve material accepted approach changes and review outcomes
+- **Records**: preserve material accepted approach changes and review outcomes
   with their revision when authorized. A small task needs no extra Issue.
 - Rework the affected phase; material scope changes return to agreement.
 - Human local acceptance gates publication. Preserve unsynced/active evidence; a

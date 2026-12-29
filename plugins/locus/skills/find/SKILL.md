@@ -52,7 +52,7 @@ readiness. Return compact alternatives when ownership is ambiguous.
 
 ## Rules
 
-- Read-only: no creation, editing, publication, synchronization or execution.
+- Keep discovery read-only. Do not create, edit, publish, sync, or execute.
 - Chat, memory and maps are leads; verify claims against their owner. Broader
   searches, siblings and unrelated history need a reason in the request.
 - Missing/inaccessible/capped evidence is Unknown/Partial, not proof of absence.

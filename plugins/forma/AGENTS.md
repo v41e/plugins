@@ -5,11 +5,11 @@ for ownership.
 
 ## Guardrails
 
-- **Catalog:** verify source links and coverage when changing guidance: 23
-  smells, 66 techniques and 22 patterns. Use unique `## Entry` headings with
-  `### Problem` and `### Solution`; link entries rather than repeated subsection
-  names.
-- **Treatments:** concise original guidance with conditions, alternatives,
-  exceptions and individual sources.
-- **Composition:** structural judgment informs the selected design/review
-  method; refactoring follows its executor. Add no competing pipeline.
+- Verify source links and coverage for all 23 smells, 66 techniques, and 22
+  patterns when changing guidance.
+- Use unique `## Entry` headings with `### Problem` and `### Solution`. Link to
+  entries instead of repeated subsection names.
+- Write concise, original guidance with conditions, alternatives, exceptions,
+  and individual sources.
+- Use structural judgment within the selected design or review method. Leave
+  refactoring to its executor and avoid a competing workflow.
