@@ -56,27 +56,28 @@ decisions:
 
 ## Rules
 
-- **Scope**: evidence sources stay read-only across files, Git, records, chats,
-  schedules and live systems. Producing the requested brief grants no dispatch
-  or work-state mutation.
-- **Coverage**: missing/inaccessible/truncated evidence is **Unknown** or
-  **Partial**. Report missing required unattended inputs rather than guessing.
-- **Time**: current state is not interval progress. Distinguish integrated,
-  released and deployed; activity/status/silence does not establish acceptance.
-- **Status**: relate changes, quiet work and investigations to goals. Supersede
-  CI failure only with newer success for the same stable workflow, branch and
-  commit; incomplete attempts remain **Partial**.
-- **Plan**: query historical progress only within `lookback`, never future
-  events. Compare impact, urgency, dependencies, readiness and uncertainty
-  against supplied capacity; label assumptions, invent no budgets or project
-  limits. Reconcile earlier recommendations with later human decisions; consider
-  stopping low-value work and opportunities beyond the backlog. Recommend focus,
-  not implementation steps or approved commitments.
-- **Retrospective**: without approved intent, state **Missing baseline** and
-  assess observed results without inventing commitments; linked decisions can
-  retain intent after temporary copies are removed. Preserve dated amendments
-  rather than rewriting original commitments. Assess execution and whether the
-  work was worthwhile, including evidenced rework/review delays; label causal
+- Treat files, Git, records, chats, schedules, and live systems as read-only
+  evidence. Producing the requested brief grants no authority to dispatch work
+  or change its state.
+- Mark missing, inaccessible, or truncated evidence **Unknown** or **Partial**.
+  Report required inputs missing from unattended runs. Do not guess.
+- Separate current state from progress during the interval. Distinguish
+  integration, release, and deployment. Activity, status, and silence do not
+  establish acceptance.
+- In status reports, relate changes, quiet work, and investigations to goals.
+  Supersede a CI failure only with a newer success for the same stable workflow,
+  branch, and commit. Incomplete attempts remain **Partial**.
+- When planning, query historical progress only within `lookback`. Never query
+  future events. Weigh impact, urgency, dependencies, readiness, and uncertainty
+  against supplied capacity. Label assumptions and never invent budgets or
+  project limits. Reconcile recommendations with later human decisions. Consider
+  stopping low-value work and looking beyond the backlog. Recommend focus
+  without prescribing implementation steps or claiming approval.
+- In retrospectives without approved intent, state **Missing baseline** and
+  assess observed results without inventing commitments. Linked decisions can
+  preserve intent after temporary copies are removed. Preserve dated amendments
+  and original commitments. Assess execution and whether the work was
+  worthwhile, including evidence of rework and review delays. Label causal
   hypotheses and require repeated evidence for recurring friction.
-- **Finish**: stop when more evidence would not change the judgment. Daily,
-  weekly and monthly are cadences, not workflows; use only warranted sections.
+- Stop when more evidence would not change the judgment. Treat daily, weekly,
+  and monthly as reporting cadences. Include only warranted sections.

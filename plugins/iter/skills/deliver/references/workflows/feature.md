@@ -54,15 +54,14 @@ result as requested; exact evidence, preserved decisions and remaining work.
 
 ## Rules
 
-- **Records**: a tracked feature's Issue holds the initial problem/proposal and
+- A tracked feature's Issue holds the initial problem or proposal and
   acceptance. Material human acceptance triggers an authorized snapshot of the
-  specification, plan or review outcome with its revision and decision. Preserve
-  complete useful content, not only a local-file link; the placement integration
-  handles native writes/read-back and pending copies.
+  specification, plan, or review outcome with its revision and decision.
+  Preserve the full useful content. A local file link alone is insufficient. The
+  placement integration handles native writes, read-back, and pending copies.
 - Rework the affected phase, retaining settled inputs. Refresh affected
   independent judgment and human decisions after material corrections.
-- Review scope matters: design/plan review does not establish code or PR
-  quality.
+- Design and plan reviews do not establish code or PR quality.
 - New scope returns to agreement. Snapshots establish preservation, not approval
   or completion. Blocked writes hold dependent work only when remote
   preservation is a required prerequisite.

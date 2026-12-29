@@ -17,36 +17,35 @@ Apply the shared
 
 ### README
 
-- **Introduction**: Name the audience, the questions these docs answer, and what
-  readers should look up in package-specific guides.
-- **Layout**: Show the actual topic owners under `docs/`. Expand grouping
-  folders just enough to expose those topics. Omit routine maintenance files and
-  topic internals.
-- **Getting Started**: Use a short numbered list even for a single topic. Link
+- In the introduction, name the audience, the questions these docs answer, and
+  what readers should look up in package-specific guides.
+- Show the actual topic owners under `docs/` in Layout. Expand grouping folders
+  just enough to expose those topics. Omit routine maintenance files and topic
+  internals.
+- Use a short numbered list in Getting Started, even for a single topic. Link
   the guide that answers a first question, show how to apply it, and explain how
   to check the result. Include the verified command for a runnable example.
-- **Work Tracking**: Use the shared table format only for a distinct
-  documentation tracker.
+- Use the shared Work Tracking table only for a distinct documentation tracker.
 
 ### AGENTS
 
-- **Scope**: Link to README and Layout when available. Link inherited Work
-  Tracking only when useful and reachable in the distributed docs. Inherit
-  shared tools, commands, style, and review policy. Repeat a command only to
-  clarify its local use.
-- **Commands**: Give the working directory, setup, and effects for supported
+- Link to README and Layout when available. Link inherited Work Tracking only
+  when useful and reachable in the distributed docs. Inherit shared tools,
+  commands, style, and review policy. Repeat a command only to clarify its local
+  use.
+- In Commands, give the working directory, setup, and effects for supported
   builds, previews, and generation. Identify the editable source and output.
-- **Testing**: Give the command and expected result for any local documentation
+- In Testing, give the command and expected result for any local documentation
   tests, such as runnable examples.
-- **Checks**: List supported static validators, setup, and working directory.
+- List supported static validators, setup, and working directory in Checks.
   Separate read-only commands from fix commands and describe what each fix
   changes.
-- **Code Style**: Link existing standards for docs and examples only where they
+- In Code Style, link existing standards for docs and examples only where they
   differ from inherited guidance.
-- **Code Review**: Link the relevant contracts. Include only review priorities
+- Link the relevant contracts in Code Review. Include only review priorities
   beyond inherited rules and automated checks.
-- **Guardrails**: Keep critical maintenance rules here. Link the source beside
-  each instruction. Keep manual verification separate from executable checks.
+- Keep critical maintenance rules in Guardrails. Link the source beside each
+  instruction. Keep manual verification separate from executable checks.
 
 ## Topics and Maintenance
 
