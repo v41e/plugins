@@ -25,9 +25,10 @@
 
 - **README** opens with the title and a short introduction for its readers.
   Follow with one local [Layout](diagrams.md#rules) in place of Structure, then
-  Getting Started. Keep useful domain sections after this common opening.
-  Include Work Tracking when applicable and retain relevant contribution and
-  license sections.
+  Getting Started. In a knowledge base, omit Layout when there are no stable
+  paths to show. Keep useful domain sections after this common opening. Include
+  Work Tracking when applicable and retain relevant contribution and license
+  sections.
 - **Getting Started** is a short numbered list in every README. Walk readers
   through one useful task, from any required setup to a recognizable result.
   Place links, commands, and examples in the steps that use them. A small
@@ -55,6 +56,8 @@
   notes. Never install a tool or add a requirement to fill a template.
 - **Links** belong beside the claim or action they support. Label them for the
   actual destination. Exact paths suffice in Layout. Avoid a second inventory.
+  In a knowledge base, link to a parent guide only when it helps readers
+  complete a task or find a resource.
 - **Changes** preserve existing responsibilities and useful custom sections.
   Keep established headings in focused edits. When moving or renaming a section,
   update inbound links and verify anchors in the destination.

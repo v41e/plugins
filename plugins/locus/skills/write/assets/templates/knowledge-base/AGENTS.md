@@ -8,6 +8,10 @@ Use the [README](README.md) for context, ownership, and coordination.
   sections, and **bold** key points.
 - Use bullets for options, numbered steps for procedures, and tables for
   comparisons. Keep each section focused on one question.
+- Use `- **Key**: value` for recurring fields and commands. Write standalone
+  rules as direct sentences without labels.
+- Preserve the author's meaning and uncertainty. Recheck dated claims before
+  citing them.
 
 ### Mermaid
 
@@ -34,10 +38,10 @@ beside it and check the rendered result in the intended viewer.
 
 ### Callouts
 
-Use [Obsidian callouts](https://obsidian.md/help/callouts) for details readers
-might miss. Use a bold label such as **Warning** when support is uncertain or
-unavailable. In compatible viewers, put the marker (e.g., `> [!warning]`) on its
-own line and prefix each body line with `>`.
+Use [callouts](https://obsidian.md/help/callouts) only in compatible viewers. If
+support is uncertain or unavailable, use a bold label such as **Warning**. Put
+the callout marker (e.g., `> [!warning]`) on its own line and prefix each body
+line with `>`.
 
 | Intent | Callout types and aliases |
 | ------ | ------------------------- |
@@ -52,5 +56,5 @@ own line and prefix each body line with `>`.
   folder structure, file names, and metadata unless asked to change them.
 - Distinguish proposals, examples, and placeholders from approved decisions.
   Cite sources beside claims and preserve the reasoning behind decisions.
-- Keep feedback, approved content, and implementation in their respective tools.
-  Check affected links and headings after edits.
+- Prefer relative links within the collection and verified URLs elsewhere. Check
+  affected links and headings after edits.

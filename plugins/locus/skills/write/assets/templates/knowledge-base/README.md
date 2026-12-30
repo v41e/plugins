@@ -1,44 +1,36 @@
 # Knowledge Base
 
-Use this handbook to follow team procedures and understand why they changed.
+Use this collection to find an answer and check its source.
 
-<!-- Use the collection or folder name as the title. Introduce its audience
-and scope. Adapt examples to actual owners. Keep useful local sections and
-remove unsupported headings, unused examples, and authoring notes. -->
+<!-- Replace the title and describe the audience and purpose. At the root,
+link to each main folder's README in context. Adapt the example and remove
+unused sections, placeholders, and hints. -->
 
 ## Layout
 
-<!-- Show only existing owners. The examples below do not require creating
-or renaming folders.
-Use one local Layout in place of Structure. Avoid a duplicate inventory.
-Show each child with its own layout by name and purpose only. -->
+<!-- Show actual paths. Stop at folders with their own README. Omit this
+section when there are no useful paths to show. -->
 
 ```text
-├── guides/ ## Steps for routine tasks
-└── decisions/ ## What we chose and why
+├── <folder>/ ## <What readers can find here>
+└── <file> ## <When to use it>
 ```
 
 ## Getting Started
 
-<!-- Walk the reader through one real task in a short numbered list. Link the
-relevant sources at each step. Keep the writing link only if it resolves. -->
+<!-- Choose one task that works without sample data. Link to the actual files
+or sections in the steps that use them. -->
 
-1. Open the guide you want to update in `guides/`.
-2. Check the approved decision in `decisions/` to see which steps changed.
-3. Revise the guide using the [writing guidelines](AGENTS.md#writing-style).
-   Follow the updated steps to verify the result.
-
-<!-- Add Boundaries or Conventions here only when readers need help deciding
-where a note belongs. In a subfolder, explain what belongs here and what stays
-with a neighboring owner. Keep shared rules at the root. -->
+1. Choose a question and search for the key terms.
+2. If you find a relevant note, follow its sources and check whether they answer
+   your question.
+3. Check that you can cite the answer or state what remains unknown.
 
 ## Work Tracking
 
-<!-- Replace these rows with stable coordination resources. In Resource, link
-each name when a URL is verified, e.g., [Handbook backlog](<verified board URL>).
-Keep live status in the tracker. Omit this section if no such resources exist. -->
+<!-- Optional. Keep one row per stable resource. Link its verified name in
+Resource. Omit this section when there is no tracker. -->
 
 | Type | Resource | Use for |
 | ---- | -------- | ------- |
-| Project board | Handbook backlog | Priorities and review assignments |
-| Shared drive | Team library | Approved source material |
+| `<type>` | `<linked name>` | `<purpose>` |

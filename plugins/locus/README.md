@@ -24,11 +24,14 @@ Locus finds, places and preserves information in its proper owner.
 
 ## Knowledge Bases
 
-Use the same [README](skills/write/assets/templates/knowledge-base/README.md)
-and [AGENTS](skills/write/assets/templates/knowledge-base/AGENTS.md) templates
-for a Markdown handbook, shared drive, or Obsidian vault. Adapt the README to
-your collection. The pair works without Locus. In a subfolder, document only
-what differs from the parent.
+Use the [README](skills/write/assets/templates/knowledge-base/README.md)
+template to introduce a collection or folder. Put shared maintenance rules in
+[AGENTS](skills/write/assets/templates/knowledge-base/AGENTS.md). Subfolders
+inherit them. Both templates work without Locus.
+
+See the
+[knowledge base guide](skills/write/references/instructions/knowledge-base.md)
+for navigation, local exceptions, and individual notes.
 
 ## Configuration
 
